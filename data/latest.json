@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-11-29T08:15:38.072240+00:00",
+  "generated_at": "2026-11-29T09:15:38.664482+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 13
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -201,32 +201,6 @@
       "rank": 2,
       "first_seen": "2026-11-22T00:15:45.229626+00:00",
       "last_seen": "2026-11-22T10:15:41.405039+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "38af23f3602ea187eb318a93d144d5b7f5f70e58897995dedcd1779eb7c55703",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "荷兰法院禁售比亚迪Ti7",
-      "url": "https://www.toutiao.com/trending/7710458995118653476/",
-      "rank": 6,
-      "first_seen": "2026-11-22T08:15:37.943765+00:00",
-      "last_seen": "2026-11-22T09:15:34.470054+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "372f5effc1bec4ad3c174fca06c735d06b09b208b7b5c2df546668eb462458e0",
-      "platform": "baidu",
-      "platform_name": "百度热搜",
-      "title": "荷兰法院禁售比亚迪Ti7",
-      "url": "https://www.baidu.com/s?wd=%E8%8D%B7%E5%85%B0%E6%B3%95%E9%99%A2%E7%A6%81%E5%94%AE%E6%AF%94%E4%BA%9A%E8%BF%AATi7",
-      "rank": 27,
-      "first_seen": "2026-11-22T07:15:36.727652+00:00",
-      "last_seen": "2026-11-22T09:15:34.470054+00:00",
       "matched_terms": [
         "brand_byd"
       ]
