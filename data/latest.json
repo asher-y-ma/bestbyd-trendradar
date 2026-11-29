@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-11-29T04:15:35.131450+00:00",
+  "generated_at": "2026-11-29T05:15:36.065583+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 15
+    "matched_current": 0,
+    "retained_signals": 14
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -242,19 +242,6 @@
       "last_seen": "2026-11-22T07:15:36.727652+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "3488870f4fd30cb8c9f6c048cd5596cc8a58fce2ded5e46454850c916b727ef0",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "腾势B5“致敬”大众途锐经典广告",
-      "url": "https://www.toutiao.com/trending/7709751856611983379/",
-      "rank": 28,
-      "first_seen": "2026-11-22T04:15:37.325537+00:00",
-      "last_seen": "2026-11-22T04:15:37.325537+00:00",
-      "matched_terms": [
-        "brand_denza"
       ]
     }
   ]
