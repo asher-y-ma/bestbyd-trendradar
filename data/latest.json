@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-11-29T13:15:36.146847+00:00",
+  "generated_at": "2026-11-29T14:15:39.120176+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
+    "matched_current": 1,
     "retained_signals": 10
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "03d9f5dfa27a13efae5e330bc75d932f00f4aa6b9a152e946e7d9a6567c1414b",
+      "platform": "weibo",
+      "platform_name": "微博",
+      "title": "半个娱乐圈在香港坐上了比亚迪",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8A%E4%B8%AA%E5%A8%B1%E4%B9%90%E5%9C%88%E5%9C%A8%E9%A6%99%E6%B8%AF%E5%9D%90%E4%B8%8A%E4%BA%86%E6%AF%94%E4%BA%9A%E8%BF%AA%23",
+      "rank": 28,
+      "first_seen": "2026-11-29T14:15:39.120176+00:00",
+      "last_seen": "2026-11-29T14:15:39.120176+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "b3c0efe18b6504a514b9024e7f4cf0f0e3f04766273d8452582bec64e79e4811",
       "platform": "toutiao",
@@ -177,19 +190,6 @@
       "matched_terms": [
         "brand_byd",
         "tech_charging"
-      ]
-    },
-    {
-      "id": "c934ce226f290a3a39e0fffd9d4e41cfe038846dc2e72ffbf50aad76585e3733",
-      "platform": "baidu",
-      "platform_name": "百度热搜",
-      "title": "荷兰裁定比亚迪抄袭路虎",
-      "url": "https://www.baidu.com/s?wd=%E8%8D%B7%E5%85%B0%E8%A3%81%E5%AE%9A%E6%AF%94%E4%BA%9A%E8%BF%AA%E6%8A%84%E8%A2%AD%E8%B7%AF%E8%99%8E",
-      "rank": 24,
-      "first_seen": "2026-11-22T10:15:41.405039+00:00",
-      "last_seen": "2026-11-22T14:15:34.492271+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
