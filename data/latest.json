@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-01T16:15:41.259185+00:00",
+  "generated_at": "2026-12-01T17:15:37.594183+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪方程豹11月销量50258台",
       "url": "https://www.toutiao.com/trending/7713904002420752420/",
-      "rank": 19,
+      "rank": 6,
       "first_seen": "2026-12-01T14:15:50.250137+00:00",
-      "last_seen": "2026-12-01T16:15:41.259185+00:00",
+      "last_seen": "2026-12-01T17:15:37.594183+00:00",
       "matched_terms": [
         "brand_byd",
         "brand_fangchengbao"
