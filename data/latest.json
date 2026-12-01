@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-01T13:15:47.634911+00:00",
+  "generated_at": "2026-12-01T14:15:50.250137+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,38 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 12
+    "matched_current": 2,
+    "retained_signals": 14
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "daab082a44811e4bfbef8cbfe361456c76fe1dcf1d4e9a5d1b8500bcae303091",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪方程豹11月销量50258台",
+      "url": "https://www.toutiao.com/trending/7713904002420752420/",
+      "rank": 6,
+      "first_seen": "2026-12-01T14:15:50.250137+00:00",
+      "last_seen": "2026-12-01T14:15:50.250137+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "brand_fangchengbao"
+      ]
+    },
+    {
+      "id": "6b1680bedcb96b2a36c989e94947b1cf8b50e721417b3ab189a34097b7d13cdd",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪11月新能源汽车销量50.02万辆",
+      "url": "https://www.toutiao.com/trending/7714298398278599195/",
+      "rank": 30,
+      "first_seen": "2026-12-01T14:15:50.250137+00:00",
+      "last_seen": "2026-12-01T14:15:50.250137+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "7c84ce7aaf90dde83ebd1c31a63793a9f0e185049f6124a18898f6fed21ab12f",
       "platform": "toutiao",
