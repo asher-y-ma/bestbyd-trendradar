@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-01T14:15:50.250137+00:00",
+  "generated_at": "2026-12-01T15:15:45.255584+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,34 +54,47 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
-    "retained_signals": 14
+    "matched_current": 3,
+    "retained_signals": 15
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
-    {
-      "id": "daab082a44811e4bfbef8cbfe361456c76fe1dcf1d4e9a5d1b8500bcae303091",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪方程豹11月销量50258台",
-      "url": "https://www.toutiao.com/trending/7713904002420752420/",
-      "rank": 6,
-      "first_seen": "2026-12-01T14:15:50.250137+00:00",
-      "last_seen": "2026-12-01T14:15:50.250137+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "brand_fangchengbao"
-      ]
-    },
     {
       "id": "6b1680bedcb96b2a36c989e94947b1cf8b50e721417b3ab189a34097b7d13cdd",
       "platform": "toutiao",
       "platform_name": "今日头条",
       "title": "比亚迪11月新能源汽车销量50.02万辆",
       "url": "https://www.toutiao.com/trending/7714298398278599195/",
-      "rank": 30,
+      "rank": 21,
       "first_seen": "2026-12-01T14:15:50.250137+00:00",
-      "last_seen": "2026-12-01T14:15:50.250137+00:00",
+      "last_seen": "2026-12-01T15:15:45.255584+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "daab082a44811e4bfbef8cbfe361456c76fe1dcf1d4e9a5d1b8500bcae303091",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪方程豹11月销量50258台",
+      "url": "https://www.toutiao.com/trending/7713904002420752420/",
+      "rank": 24,
+      "first_seen": "2026-12-01T14:15:50.250137+00:00",
+      "last_seen": "2026-12-01T15:15:45.255584+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "brand_fangchengbao"
+      ]
+    },
+    {
+      "id": "3873dd7e48f709bb27a777e289a3d3d7a932855ae6435e65bc298b66c65944e7",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪的欧洲战局该怎么打",
+      "url": "https://www.toutiao.com/trending/7714309491692408358/",
+      "rank": 29,
+      "first_seen": "2026-12-01T15:15:45.255584+00:00",
+      "last_seen": "2026-12-01T15:15:45.255584+00:00",
       "matched_terms": [
         "brand_byd"
       ]
