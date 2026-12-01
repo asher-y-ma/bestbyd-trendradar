@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-01T17:15:37.594183+00:00",
+  "generated_at": "2026-12-01T18:15:42.635331+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,7 +54,7 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
+    "matched_current": 2,
     "retained_signals": 15
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
@@ -65,12 +65,25 @@
       "platform_name": "今日头条",
       "title": "比亚迪方程豹11月销量50258台",
       "url": "https://www.toutiao.com/trending/7713904002420752420/",
-      "rank": 6,
+      "rank": 29,
       "first_seen": "2026-12-01T14:15:50.250137+00:00",
-      "last_seen": "2026-12-01T17:15:37.594183+00:00",
+      "last_seen": "2026-12-01T18:15:42.635331+00:00",
       "matched_terms": [
         "brand_byd",
         "brand_fangchengbao"
+      ]
+    },
+    {
+      "id": "58eb2584043bafbe704be32342f5ec40bcfc5075dcd525e4d9f4ecfdb0895904",
+      "platform": "baidu",
+      "platform_name": "百度热搜",
+      "title": "比亚迪11月新能源汽车销量50.02万辆",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA11%E6%9C%88%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E9%94%80%E9%87%8F50.02%E4%B8%87%E8%BE%86",
+      "rank": 30,
+      "first_seen": "2026-12-01T18:15:42.635331+00:00",
+      "last_seen": "2026-12-01T18:15:42.635331+00:00",
+      "matched_terms": [
+        "brand_byd"
       ]
     },
     {
@@ -242,20 +255,6 @@
       "last_seen": "2026-11-25T14:15:39.890686+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "57bdf841cc80867b4028533819d7953a7a038e38f4b65eb998cc551c682e87b5",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "第三代唐搭载比亚迪线控底盘",
-      "url": "https://www.toutiao.com/trending/7710801389961691172/",
-      "rank": 23,
-      "first_seen": "2026-11-24T15:15:39.082001+00:00",
-      "last_seen": "2026-11-24T18:15:39.668386+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "model_tang"
       ]
     }
   ]
