@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-01T04:15:41.696816+00:00",
+  "generated_at": "2026-12-01T05:15:37.163483+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪黑色星期五在德国打响价格战",
       "url": "https://www.toutiao.com/trending/7713907716967710746/",
-      "rank": 22,
+      "rank": 19,
       "first_seen": "2026-12-01T04:15:41.696816+00:00",
-      "last_seen": "2026-12-01T04:15:41.696816+00:00",
+      "last_seen": "2026-12-01T05:15:37.163483+00:00",
       "matched_terms": [
         "brand_byd"
       ]
