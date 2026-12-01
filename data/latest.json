@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-01T19:15:46.210310+00:00",
+  "generated_at": "2026-12-01T20:15:44.216058+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 15
+    "matched_current": 2,
+    "retained_signals": 16
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,12 +65,25 @@
       "platform_name": "今日头条",
       "title": "比亚迪方程豹11月销量50258台",
       "url": "https://www.toutiao.com/trending/7713904002420752420/",
-      "rank": 23,
+      "rank": 25,
       "first_seen": "2026-12-01T14:15:50.250137+00:00",
-      "last_seen": "2026-12-01T19:15:46.210310+00:00",
+      "last_seen": "2026-12-01T20:15:44.216058+00:00",
       "matched_terms": [
         "brand_byd",
         "brand_fangchengbao"
+      ]
+    },
+    {
+      "id": "6136f03fd48654c6181d2bb002449e172e28f5f79e277ccf47fd2a689f3d4d79",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "为何比亚迪员工数量10个月反增15万",
+      "url": "https://www.toutiao.com/trending/7714273295020854803/",
+      "rank": 28,
+      "first_seen": "2026-12-01T20:15:44.216058+00:00",
+      "last_seen": "2026-12-01T20:15:44.216058+00:00",
+      "matched_terms": [
+        "brand_byd"
       ]
     },
     {
