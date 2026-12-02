@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T01:15:42.797285+00:00",
+  "generated_at": "2026-12-02T02:15:42.008980+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "巴菲特曾重仓比亚迪获利超40倍",
       "url": "https://www.toutiao.com/trending/7714493612222008870/",
-      "rank": 13,
+      "rank": 18,
       "first_seen": "2026-12-02T01:15:42.797285+00:00",
-      "last_seen": "2026-12-02T01:15:42.797285+00:00",
+      "last_seen": "2026-12-02T02:15:42.008980+00:00",
       "matched_terms": [
         "brand_byd"
       ]
