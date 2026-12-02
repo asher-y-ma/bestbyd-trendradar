@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T16:15:46.191571+00:00",
+  "generated_at": "2026-12-02T17:15:40.550870+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 2,
-    "retained_signals": 22
+    "retained_signals": 21
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,7 @@
       "url": "https://www.toutiao.com/trending/7714265872835068425/",
       "rank": 6,
       "first_seen": "2026-12-02T15:15:47.090300+00:00",
-      "last_seen": "2026-12-02T16:15:46.191571+00:00",
+      "last_seen": "2026-12-02T17:15:40.550870+00:00",
       "matched_terms": [
         "brand_fangchengbao"
       ]
@@ -80,7 +80,7 @@
       "url": "https://www.zhihu.com/question/2111204635960501276",
       "rank": 12,
       "first_seen": "2026-12-02T10:15:39.047265+00:00",
-      "last_seen": "2026-12-02T16:15:46.191571+00:00",
+      "last_seen": "2026-12-02T17:15:40.550870+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -333,19 +333,6 @@
       "last_seen": "2026-11-26T06:15:35.657219+00:00",
       "matched_terms": [
         "model_tang"
-      ]
-    },
-    {
-      "id": "325bfefbdebad14a2ca72432e5378799783bacea72883ab4d87781773cf50e7c",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "王传福如何逼出比亚迪逆袭奇迹",
-      "url": "https://www.toutiao.com/trending/7712087768578395702/",
-      "rank": 24,
-      "first_seen": "2026-11-25T17:15:38.627320+00:00",
-      "last_seen": "2026-11-25T17:15:38.627320+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
