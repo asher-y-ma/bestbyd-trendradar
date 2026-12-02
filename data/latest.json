@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T13:15:38.968671+00:00",
+  "generated_at": "2026-12-02T14:15:42.036236+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,24 +54,11 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
-    "retained_signals": 22
+    "matched_current": 1,
+    "retained_signals": 21
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
-    {
-      "id": "58e16ff4041af0caeeb6646549a4d3ea5c0cadf55fc5eb920687ce5eecd2dee9",
-      "platform": "weibo",
-      "platform_name": "微博",
-      "title": "比亚迪",
-      "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E4%BA%9A%E8%BF%AA",
-      "rank": 16,
-      "first_seen": "2026-12-02T12:15:34.861065+00:00",
-      "last_seen": "2026-12-02T13:15:38.968671+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
     {
       "id": "a9b93c6b5005fc873c9fd01ea43fb1c98100544095bf3ef811e141219335ead5",
       "platform": "zhihu",
@@ -80,6 +67,19 @@
       "url": "https://www.zhihu.com/question/2111204635960501276",
       "rank": 17,
       "first_seen": "2026-12-02T10:15:39.047265+00:00",
+      "last_seen": "2026-12-02T14:15:42.036236+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "58e16ff4041af0caeeb6646549a4d3ea5c0cadf55fc5eb920687ce5eecd2dee9",
+      "platform": "weibo",
+      "platform_name": "微博",
+      "title": "比亚迪",
+      "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E4%BA%9A%E8%BF%AA",
+      "rank": 16,
+      "first_seen": "2026-12-02T12:15:34.861065+00:00",
       "last_seen": "2026-12-02T13:15:38.968671+00:00",
       "matched_terms": [
         "brand_byd"
@@ -331,19 +331,6 @@
       "rank": 24,
       "first_seen": "2026-11-25T17:15:38.627320+00:00",
       "last_seen": "2026-11-25T17:15:38.627320+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "7a87d009c0105ff40164d573220419a99eb507ebb38dffa059f04a9fd5e4eb8b",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "如何看待比亚迪将在法国摩泽尔地区建立工厂？",
-      "url": "https://www.zhihu.com/question/2108727830418933059",
-      "rank": 20,
-      "first_seen": "2026-11-25T10:15:38.497695+00:00",
-      "last_seen": "2026-11-25T14:15:39.890686+00:00",
       "matched_terms": [
         "brand_byd"
       ]
