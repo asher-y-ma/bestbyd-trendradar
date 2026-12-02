@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T09:15:38.102148+00:00",
+  "generated_at": "2026-12-02T10:15:39.047265+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,20 +54,46 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 18
+    "matched_current": 3,
+    "retained_signals": 20
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "a9b93c6b5005fc873c9fd01ea43fb1c98100544095bf3ef811e141219335ead5",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？",
+      "url": "https://www.zhihu.com/question/2111204635960501276",
+      "rank": 4,
+      "first_seen": "2026-12-02T10:15:39.047265+00:00",
+      "last_seen": "2026-12-02T10:15:39.047265+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "ff475b4ac6bada708efdfb3b0b18b28c54350e8b1704d46654f64de96e538d70",
       "platform": "toutiao",
       "platform_name": "今日头条",
       "title": "巴菲特为何持有比亚迪17年",
       "url": "https://www.toutiao.com/trending/7714612689594486291/",
-      "rank": 17,
+      "rank": 21,
       "first_seen": "2026-12-02T09:15:38.102148+00:00",
-      "last_seen": "2026-12-02T09:15:38.102148+00:00",
+      "last_seen": "2026-12-02T10:15:39.047265+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "f89f8b694f4de505f15d485aefa6289f2bfbf5977ddf9355c74e761107bbc66a",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪发文悼念巴菲特",
+      "url": "https://www.toutiao.com/trending/7714536002135736356/",
+      "rank": 26,
+      "first_seen": "2026-12-02T10:15:39.047265+00:00",
+      "last_seen": "2026-12-02T10:15:39.047265+00:00",
       "matched_terms": [
         "brand_byd"
       ]
