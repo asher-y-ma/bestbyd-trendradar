@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T10:15:39.047265+00:00",
+  "generated_at": "2026-12-02T11:15:42.406652+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 3,
-    "retained_signals": 20
+    "retained_signals": 21
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？",
       "url": "https://www.zhihu.com/question/2111204635960501276",
-      "rank": 4,
+      "rank": 16,
       "first_seen": "2026-12-02T10:15:39.047265+00:00",
-      "last_seen": "2026-12-02T10:15:39.047265+00:00",
+      "last_seen": "2026-12-02T11:15:42.406652+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,9 +78,22 @@
       "platform_name": "今日头条",
       "title": "巴菲特为何持有比亚迪17年",
       "url": "https://www.toutiao.com/trending/7714612689594486291/",
-      "rank": 21,
+      "rank": 24,
       "first_seen": "2026-12-02T09:15:38.102148+00:00",
-      "last_seen": "2026-12-02T10:15:39.047265+00:00",
+      "last_seen": "2026-12-02T11:15:42.406652+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "4f8748b747297c6908198c1387ca777609b524b5892ecb71aef45dd92ab78ac7",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪获时速120公里L3测试牌照",
+      "url": "https://www.toutiao.com/trending/7714294507831722522/",
+      "rank": 30,
+      "first_seen": "2026-12-02T11:15:42.406652+00:00",
+      "last_seen": "2026-12-02T11:15:42.406652+00:00",
       "matched_terms": [
         "brand_byd"
       ]
