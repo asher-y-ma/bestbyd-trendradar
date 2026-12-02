@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T17:15:40.550870+00:00",
+  "generated_at": "2026-12-02T18:16:23.645698+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
-    "retained_signals": 21
+    "matched_current": 3,
+    "retained_signals": 22
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,7 @@
       "url": "https://www.toutiao.com/trending/7714265872835068425/",
       "rank": 6,
       "first_seen": "2026-12-02T15:15:47.090300+00:00",
-      "last_seen": "2026-12-02T17:15:40.550870+00:00",
+      "last_seen": "2026-12-02T18:16:23.645698+00:00",
       "matched_terms": [
         "brand_fangchengbao"
       ]
@@ -80,7 +80,20 @@
       "url": "https://www.zhihu.com/question/2111204635960501276",
       "rank": 12,
       "first_seen": "2026-12-02T10:15:39.047265+00:00",
-      "last_seen": "2026-12-02T17:15:40.550870+00:00",
+      "last_seen": "2026-12-02T18:16:23.645698+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "55fb5735204f29ec0b93fd5ee6152fb51ae6ad6dd8dc2d7d69bb1c0ec97010e5",
+      "platform": "baidu",
+      "platform_name": "百度热搜",
+      "title": "比亚迪国内首款皮卡来了",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%9B%BD%E5%86%85%E9%A6%96%E6%AC%BE%E7%9A%AE%E5%8D%A1%E6%9D%A5%E4%BA%86",
+      "rank": 13,
+      "first_seen": "2026-12-02T18:16:23.645698+00:00",
+      "last_seen": "2026-12-02T18:16:23.645698+00:00",
       "matched_terms": [
         "brand_byd"
       ]
