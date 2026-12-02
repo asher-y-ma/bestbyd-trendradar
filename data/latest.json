@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T08:15:41.022232+00:00",
+  "generated_at": "2026-12-02T09:15:38.102148+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 17
+    "matched_current": 1,
+    "retained_signals": 18
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "ff475b4ac6bada708efdfb3b0b18b28c54350e8b1704d46654f64de96e538d70",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "巴菲特为何持有比亚迪17年",
+      "url": "https://www.toutiao.com/trending/7714612689594486291/",
+      "rank": 17,
+      "first_seen": "2026-12-02T09:15:38.102148+00:00",
+      "last_seen": "2026-12-02T09:15:38.102148+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "fd26c275e49c23276abe8dfb6a6040bcacb53465157df32501d5948d79e30144",
       "platform": "toutiao",
