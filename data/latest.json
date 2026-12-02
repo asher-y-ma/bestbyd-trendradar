@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T12:15:34.861065+00:00",
+  "generated_at": "2026-12-02T13:15:38.968671+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "微博",
       "title": "比亚迪",
       "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E4%BA%9A%E8%BF%AA",
-      "rank": 9,
+      "rank": 16,
       "first_seen": "2026-12-02T12:15:34.861065+00:00",
-      "last_seen": "2026-12-02T12:15:34.861065+00:00",
+      "last_seen": "2026-12-02T13:15:38.968671+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,9 +78,9 @@
       "platform_name": "知乎",
       "title": "比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？",
       "url": "https://www.zhihu.com/question/2111204635960501276",
-      "rank": 18,
+      "rank": 17,
       "first_seen": "2026-12-02T10:15:39.047265+00:00",
-      "last_seen": "2026-12-02T12:15:34.861065+00:00",
+      "last_seen": "2026-12-02T13:15:38.968671+00:00",
       "matched_terms": [
         "brand_byd"
       ]
