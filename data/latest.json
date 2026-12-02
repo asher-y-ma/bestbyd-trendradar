@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T00:15:39.048131+00:00",
+  "generated_at": "2026-12-02T01:15:42.797285+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 16
+    "matched_current": 1,
+    "retained_signals": 17
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "fd26c275e49c23276abe8dfb6a6040bcacb53465157df32501d5948d79e30144",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "巴菲特曾重仓比亚迪获利超40倍",
+      "url": "https://www.toutiao.com/trending/7714493612222008870/",
+      "rank": 13,
+      "first_seen": "2026-12-02T01:15:42.797285+00:00",
+      "last_seen": "2026-12-02T01:15:42.797285+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "daab082a44811e4bfbef8cbfe361456c76fe1dcf1d4e9a5d1b8500bcae303091",
       "platform": "toutiao",
