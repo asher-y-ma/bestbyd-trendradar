@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-02T19:17:20.824381+00:00",
+  "generated_at": "2026-12-02T20:15:47.986951+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "方程豹鲨鱼21.68万",
       "url": "https://www.toutiao.com/trending/7714265872835068425/",
-      "rank": 8,
+      "rank": 10,
       "first_seen": "2026-12-02T15:15:47.090300+00:00",
-      "last_seen": "2026-12-02T19:17:20.824381+00:00",
+      "last_seen": "2026-12-02T20:15:47.986951+00:00",
       "matched_terms": [
         "brand_fangchengbao"
       ]
@@ -78,9 +78,9 @@
       "platform_name": "知乎",
       "title": "比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？",
       "url": "https://www.zhihu.com/question/2111204635960501276",
-      "rank": 12,
+      "rank": 11,
       "first_seen": "2026-12-02T10:15:39.047265+00:00",
-      "last_seen": "2026-12-02T19:17:20.824381+00:00",
+      "last_seen": "2026-12-02T20:15:47.986951+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -91,9 +91,9 @@
       "platform_name": "百度热搜",
       "title": "比亚迪国内首款皮卡来了",
       "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%9B%BD%E5%86%85%E9%A6%96%E6%AC%BE%E7%9A%AE%E5%8D%A1%E6%9D%A5%E4%BA%86",
-      "rank": 13,
+      "rank": 12,
       "first_seen": "2026-12-02T18:16:23.645698+00:00",
-      "last_seen": "2026-12-02T19:17:20.824381+00:00",
+      "last_seen": "2026-12-02T20:15:47.986951+00:00",
       "matched_terms": [
         "brand_byd"
       ]
