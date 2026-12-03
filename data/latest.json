@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-03T10:15:40.377547+00:00",
+  "generated_at": "2026-12-03T11:15:48.295726+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -60,30 +60,30 @@
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
     {
-      "id": "636557b4b8b16401c243f721a4ca7dbd55f4dc76cbf73c323c1d5d4fb084b7e8",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "如何评价 21.68 万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？",
-      "url": "https://www.zhihu.com/question/2111549160994377811",
-      "rank": 7,
-      "first_seen": "2026-12-03T00:15:42.337302+00:00",
-      "last_seen": "2026-12-03T10:15:40.377547+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "brand_fangchengbao"
-      ]
-    },
-    {
       "id": "51b41ef3985f9534d732dd3468beebd4bb84df0c1047b26da990e7d58fcc7d99",
       "platform": "toutiao",
       "platform_name": "今日头条",
       "title": "比亚迪为什么盯上皮卡",
       "url": "https://www.toutiao.com/trending/7714984047146962473/",
-      "rank": 14,
+      "rank": 6,
       "first_seen": "2026-12-03T10:15:40.377547+00:00",
-      "last_seen": "2026-12-03T10:15:40.377547+00:00",
+      "last_seen": "2026-12-03T11:15:48.295726+00:00",
       "matched_terms": [
         "brand_byd"
+      ]
+    },
+    {
+      "id": "636557b4b8b16401c243f721a4ca7dbd55f4dc76cbf73c323c1d5d4fb084b7e8",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "如何评价 21.68 万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？",
+      "url": "https://www.zhihu.com/question/2111549160994377811",
+      "rank": 11,
+      "first_seen": "2026-12-03T00:15:42.337302+00:00",
+      "last_seen": "2026-12-03T11:15:48.295726+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "brand_fangchengbao"
       ]
     },
     {
