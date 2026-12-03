@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-03T20:15:43.237517+00:00",
+  "generated_at": "2026-12-03T21:15:39.381991+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪高管：中国车市是最好的练兵场",
       "url": "https://www.toutiao.com/trending/7715037430503444011/",
-      "rank": 24,
+      "rank": 23,
       "first_seen": "2026-12-03T15:15:53.678952+00:00",
-      "last_seen": "2026-12-03T20:15:43.237517+00:00",
+      "last_seen": "2026-12-03T21:15:39.381991+00:00",
       "matched_terms": [
         "brand_byd"
       ]
