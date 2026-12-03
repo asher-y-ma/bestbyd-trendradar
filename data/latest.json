@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-03T00:15:42.337302+00:00",
+  "generated_at": "2026-12-03T01:15:42.525076+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 3,
-    "retained_signals": 23
+    "matched_current": 4,
+    "retained_signals": 24
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,10 +67,23 @@
       "url": "https://www.zhihu.com/question/2111549160994377811",
       "rank": 5,
       "first_seen": "2026-12-03T00:15:42.337302+00:00",
-      "last_seen": "2026-12-03T00:15:42.337302+00:00",
+      "last_seen": "2026-12-03T01:15:42.525076+00:00",
       "matched_terms": [
         "brand_byd",
         "brand_fangchengbao"
+      ]
+    },
+    {
+      "id": "37799727cfd8af8efe708b93575a27752c68ef7e67def2c420328d6704f5bebb",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "广州车展：比亚迪在学两田",
+      "url": "https://www.toutiao.com/trending/7714715886283931699/",
+      "rank": 20,
+      "first_seen": "2026-12-03T01:15:42.525076+00:00",
+      "last_seen": "2026-12-03T01:15:42.525076+00:00",
+      "matched_terms": [
+        "brand_byd"
       ]
     },
     {
@@ -79,9 +92,9 @@
       "platform_name": "今日头条",
       "title": "方程豹鲨鱼21.68万",
       "url": "https://www.toutiao.com/trending/7714265872835068425/",
-      "rank": 21,
+      "rank": 27,
       "first_seen": "2026-12-02T15:15:47.090300+00:00",
-      "last_seen": "2026-12-03T00:15:42.337302+00:00",
+      "last_seen": "2026-12-03T01:15:42.525076+00:00",
       "matched_terms": [
         "brand_fangchengbao"
       ]
@@ -92,9 +105,9 @@
       "platform_name": "百度热搜",
       "title": "比亚迪国内首款皮卡来了",
       "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%9B%BD%E5%86%85%E9%A6%96%E6%AC%BE%E7%9A%AE%E5%8D%A1%E6%9D%A5%E4%BA%86",
-      "rank": 26,
+      "rank": 29,
       "first_seen": "2026-12-02T18:16:23.645698+00:00",
-      "last_seen": "2026-12-03T00:15:42.337302+00:00",
+      "last_seen": "2026-12-03T01:15:42.525076+00:00",
       "matched_terms": [
         "brand_byd"
       ]
