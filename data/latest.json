@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-03T07:15:37.625172+00:00",
+  "generated_at": "2026-12-03T08:15:38.542538+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 23
+    "retained_signals": 22
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "如何评价 21.68 万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？",
       "url": "https://www.zhihu.com/question/2111549160994377811",
-      "rank": 11,
+      "rank": 12,
       "first_seen": "2026-12-03T00:15:42.337302+00:00",
-      "last_seen": "2026-12-03T07:15:37.625172+00:00",
+      "last_seen": "2026-12-03T08:15:38.542538+00:00",
       "matched_terms": [
         "brand_byd",
         "brand_fangchengbao"
@@ -345,19 +345,6 @@
       "rank": 24,
       "first_seen": "2026-11-27T02:15:37.004400+00:00",
       "last_seen": "2026-11-27T02:15:37.004400+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "b08391c4f2aeee755c5b099a0235fd5dd6a235976a47b6d37c6dd0c7994116f7",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪为何要买下法国工厂",
-      "url": "https://www.toutiao.com/trending/7712324660188188179/",
-      "rank": 28,
-      "first_seen": "2026-11-26T07:15:39.595406+00:00",
-      "last_seen": "2026-11-26T07:15:39.595406+00:00",
       "matched_terms": [
         "brand_byd"
       ]
