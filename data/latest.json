@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-03T05:15:38.967299+00:00",
+  "generated_at": "2026-12-03T06:15:37.906912+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 24
+    "retained_signals": 23
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "如何评价 21.68 万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？",
       "url": "https://www.zhihu.com/question/2111549160994377811",
-      "rank": 5,
+      "rank": 7,
       "first_seen": "2026-12-03T00:15:42.337302+00:00",
-      "last_seen": "2026-12-03T05:15:38.967299+00:00",
+      "last_seen": "2026-12-03T06:15:37.906912+00:00",
       "matched_terms": [
         "brand_byd",
         "brand_fangchengbao"
@@ -360,19 +360,6 @@
       "last_seen": "2026-11-26T07:15:39.595406+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "fa76120559984c0a113ad3e9d9acb0c988709607ca748c2d53b087c4d0f3f5c8",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "第三代唐EV售价比预售便宜近4万元",
-      "url": "https://www.toutiao.com/trending/7711428764030418953/",
-      "rank": 17,
-      "first_seen": "2026-11-26T04:15:39.773555+00:00",
-      "last_seen": "2026-11-26T06:15:35.657219+00:00",
-      "matched_terms": [
-        "model_tang"
       ]
     }
   ]
