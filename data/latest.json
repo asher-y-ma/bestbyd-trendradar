@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-04T01:19:02.261947+00:00",
+  "generated_at": "2026-12-04T02:15:39.639685+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 24
+    "retained_signals": 23
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -360,19 +360,6 @@
       "matched_terms": [
         "brand_byd",
         "brand_yangwang"
-      ]
-    },
-    {
-      "id": "4bafc10f0c930a06bf91eeb29053f619905d31f6b70dc1716b30470086322339",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "广州车展比亚迪新车盘点",
-      "url": "https://www.toutiao.com/trending/7709025955452338697/",
-      "rank": 24,
-      "first_seen": "2026-11-27T02:15:37.004400+00:00",
-      "last_seen": "2026-11-27T02:15:37.004400+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
