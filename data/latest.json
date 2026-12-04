@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-04T03:15:38.020066+00:00",
+  "generated_at": "2026-12-04T04:15:37.273034+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 23
+    "matched_current": 1,
+    "retained_signals": 24
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "921a2c5b92b7291724ec8f7014faf65dea467b133a7e1010a2d5bfb1dcee1b04",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "方程豹鲨鱼皮卡回国后战力如何",
+      "url": "https://www.toutiao.com/trending/7714781281761886227/",
+      "rank": 19,
+      "first_seen": "2026-12-04T04:15:37.273034+00:00",
+      "last_seen": "2026-12-04T04:15:37.273034+00:00",
+      "matched_terms": [
+        "brand_fangchengbao"
+      ]
+    },
     {
       "id": "6a43ae644cb3c16b51879ab9e6787716ad3998ee108578008b44ff24ab347d39",
       "platform": "toutiao",
