@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-04T17:15:37.945873+00:00",
+  "generated_at": "2026-12-04T18:15:36.554308+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 27
+    "retained_signals": 26
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -397,20 +397,6 @@
       "first_seen": "2026-11-29T03:15:36.586417+00:00",
       "last_seen": "2026-11-29T04:15:35.131450+00:00",
       "matched_terms": [
-        "brand_yangwang"
-      ]
-    },
-    {
-      "id": "3ba7131811803db186c9b690aff0ec1651a965235c8cbcb869d9ef55f970584a",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪仰望汽车高管：仰望就是仰望",
-      "url": "https://www.toutiao.com/trending/7712767863052009993/",
-      "rank": 28,
-      "first_seen": "2026-11-27T12:15:39.214596+00:00",
-      "last_seen": "2026-11-27T17:15:49.423328+00:00",
-      "matched_terms": [
-        "brand_byd",
         "brand_yangwang"
       ]
     }
