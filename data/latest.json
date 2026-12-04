@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-04T04:15:37.273034+00:00",
+  "generated_at": "2026-12-04T05:15:36.260598+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,10 +55,23 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 24
+    "retained_signals": 25
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "4bdbb7df7b3782b33066eb5d3be01b702d45def3820c89d0a18a7514a278839f",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪：在智驾领域将全球领先",
+      "url": "https://www.toutiao.com/trending/7715050770140201481/",
+      "rank": 8,
+      "first_seen": "2026-12-04T05:15:36.260598+00:00",
+      "last_seen": "2026-12-04T05:15:36.260598+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "921a2c5b92b7291724ec8f7014faf65dea467b133a7e1010a2d5bfb1dcee1b04",
       "platform": "toutiao",
