@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-04T06:15:40.152003+00:00",
+  "generated_at": "2026-12-04T07:15:37.068890+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
-    "retained_signals": 25
+    "matched_current": 1,
+    "retained_signals": 26
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "251cd195700673fc91595357ac39accb88ef9adbef25364cc8fdb6bf4a187fa8",
+      "platform": "weibo",
+      "platform_name": "微博",
+      "title": "比亚迪欧洲市场再进一步",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AF%94%E4%BA%9A%E8%BF%AA%E6%AC%A7%E6%B4%B2%E5%B8%82%E5%9C%BA%E5%86%8D%E8%BF%9B%E4%B8%80%E6%AD%A5%23",
+      "rank": 30,
+      "first_seen": "2026-12-04T07:15:37.068890+00:00",
+      "last_seen": "2026-12-04T07:15:37.068890+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "4bdbb7df7b3782b33066eb5d3be01b702d45def3820c89d0a18a7514a278839f",
       "platform": "toutiao",
