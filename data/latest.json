@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-06T03:15:42.969431+00:00",
+  "generated_at": "2026-12-06T04:15:39.606562+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 26
+    "retained_signals": 25
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -385,19 +385,6 @@
       "last_seen": "2026-11-29T14:15:39.120176+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "b3c0efe18b6504a514b9024e7f4cf0f0e3f04766273d8452582bec64e79e4811",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "王传福现身仰望展台",
-      "url": "https://www.toutiao.com/trending/7713119828378353700/",
-      "rank": 17,
-      "first_seen": "2026-11-29T03:15:36.586417+00:00",
-      "last_seen": "2026-11-29T04:15:35.131450+00:00",
-      "matched_terms": [
-        "brand_yangwang"
       ]
     }
   ]
