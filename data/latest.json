@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-06T13:15:37.360694+00:00",
+  "generated_at": "2026-12-06T14:15:42.372199+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 25
+    "retained_signals": 24
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -370,19 +370,6 @@
       "rank": 1,
       "first_seen": "2026-11-30T09:15:42.757496+00:00",
       "last_seen": "2026-11-30T11:15:35.808953+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "03d9f5dfa27a13efae5e330bc75d932f00f4aa6b9a152e946e7d9a6567c1414b",
-      "platform": "weibo",
-      "platform_name": "微博",
-      "title": "半个娱乐圈在香港坐上了比亚迪",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8A%E4%B8%AA%E5%A8%B1%E4%B9%90%E5%9C%88%E5%9C%A8%E9%A6%99%E6%B8%AF%E5%9D%90%E4%B8%8A%E4%BA%86%E6%AF%94%E4%BA%9A%E8%BF%AA%23",
-      "rank": 28,
-      "first_seen": "2026-11-29T14:15:39.120176+00:00",
-      "last_seen": "2026-11-29T14:15:39.120176+00:00",
       "matched_terms": [
         "brand_byd"
       ]
