@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-07T12:15:40.875405+00:00",
+  "generated_at": "2026-12-07T13:15:40.911777+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 24
+    "matched_current": 1,
+    "retained_signals": 25
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "11b485048e64854977ac2408914570159bdd319c3800a0a8d3fd38af6141bc15",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪去年社保缴费超200亿",
+      "url": "https://www.toutiao.com/trending/7716510477857571355/",
+      "rank": 20,
+      "first_seen": "2026-12-07T13:15:40.911777+00:00",
+      "last_seen": "2026-12-07T13:15:40.911777+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "8f1b684077cf8f9fa731029eace38ab908a450d85f7bd7be4a6ca308caf7b5c2",
       "platform": "toutiao",
