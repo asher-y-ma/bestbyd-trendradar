@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-07T00:15:40.936417+00:00",
+  "generated_at": "2026-12-07T01:15:36.720844+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 24
+    "matched_current": 1,
+    "retained_signals": 25
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "8f1b684077cf8f9fa731029eace38ab908a450d85f7bd7be4a6ca308caf7b5c2",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪在日销量11月为何暴增",
+      "url": "https://www.toutiao.com/trending/7716211853549899290/",
+      "rank": 7,
+      "first_seen": "2026-12-07T01:15:36.720844+00:00",
+      "last_seen": "2026-12-07T01:15:36.720844+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "a46070d699d95e69d1c483f661b1a78ffaa5feb43230f9381c0189675dba06c2",
       "platform": "toutiao",
