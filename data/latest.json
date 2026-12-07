@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-07T01:15:36.720844+00:00",
+  "generated_at": "2026-12-07T02:15:39.364223+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪在日销量11月为何暴增",
       "url": "https://www.toutiao.com/trending/7716211853549899290/",
-      "rank": 7,
+      "rank": 22,
       "first_seen": "2026-12-07T01:15:36.720844+00:00",
-      "last_seen": "2026-12-07T01:15:36.720844+00:00",
+      "last_seen": "2026-12-07T02:15:39.364223+00:00",
       "matched_terms": [
         "brand_byd"
       ]
