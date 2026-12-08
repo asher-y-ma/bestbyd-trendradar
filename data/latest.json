@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-08T08:00:47.818858+00:00",
+  "generated_at": "2026-12-08T09:01:03.240412+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪把零下30℃低温舱搬到车展",
       "url": "https://www.toutiao.com/trending/7716610370353414665/",
-      "rank": 23,
+      "rank": 17,
       "first_seen": "2026-12-08T08:00:47.818858+00:00",
-      "last_seen": "2026-12-08T08:00:47.818858+00:00",
+      "last_seen": "2026-12-08T09:01:03.240412+00:00",
       "matched_terms": [
         "brand_byd"
       ]
