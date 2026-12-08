@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-08T21:00:57.044208+00:00",
+  "generated_at": "2026-12-08T22:01:04.602507+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,11 +20,6 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
-        "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -51,11 +46,16 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 22
+    "total_items": 183,
+    "matched_current": 1,
+    "retained_signals": 21
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,7 @@
       "url": "https://www.toutiao.com/trending/7716899303922355721/",
       "rank": 24,
       "first_seen": "2026-12-08T17:01:08.133988+00:00",
-      "last_seen": "2026-12-08T20:00:59.160185+00:00",
+      "last_seen": "2026-12-08T22:01:04.602507+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -332,19 +332,6 @@
       "matched_terms": [
         "brand_byd",
         "brand_fangchengbao"
-      ]
-    },
-    {
-      "id": "6136f03fd48654c6181d2bb002449e172e28f5f79e277ccf47fd2a689f3d4d79",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "为何比亚迪员工数量10个月反增15万",
-      "url": "https://www.toutiao.com/trending/7714273295020854803/",
-      "rank": 20,
-      "first_seen": "2026-12-01T20:15:44.216058+00:00",
-      "last_seen": "2026-12-01T21:15:39.697013+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
