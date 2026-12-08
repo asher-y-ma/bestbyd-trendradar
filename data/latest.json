@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-08T18:01:00.512350+00:00",
+  "generated_at": "2026-12-08T19:00:59.282306+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 23
+    "matched_current": 1,
+    "retained_signals": 22
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪女将打败多数造车新势力",
       "url": "https://www.toutiao.com/trending/7716899303922355721/",
-      "rank": 30,
+      "rank": 24,
       "first_seen": "2026-12-08T17:01:08.133988+00:00",
-      "last_seen": "2026-12-08T17:01:08.133988+00:00",
+      "last_seen": "2026-12-08T19:00:59.282306+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -343,19 +343,6 @@
       "rank": 20,
       "first_seen": "2026-12-01T20:15:44.216058+00:00",
       "last_seen": "2026-12-01T21:15:39.697013+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "58eb2584043bafbe704be32342f5ec40bcfc5075dcd525e4d9f4ecfdb0895904",
-      "platform": "baidu",
-      "platform_name": "百度热搜",
-      "title": "比亚迪11月新能源汽车销量50.02万辆",
-      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA11%E6%9C%88%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E9%94%80%E9%87%8F50.02%E4%B8%87%E8%BE%86",
-      "rank": 30,
-      "first_seen": "2026-12-01T18:15:42.635331+00:00",
-      "last_seen": "2026-12-01T18:15:42.635331+00:00",
       "matched_terms": [
         "brand_byd"
       ]
