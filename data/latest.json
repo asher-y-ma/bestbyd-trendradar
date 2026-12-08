@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-08T19:00:59.282306+00:00",
+  "generated_at": "2026-12-08T20:00:59.160185+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -67,7 +67,7 @@
       "url": "https://www.toutiao.com/trending/7716899303922355721/",
       "rank": 24,
       "first_seen": "2026-12-08T17:01:08.133988+00:00",
-      "last_seen": "2026-12-08T19:00:59.282306+00:00",
+      "last_seen": "2026-12-08T20:00:59.160185+00:00",
       "matched_terms": [
         "brand_byd"
       ]
