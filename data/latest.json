@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-08T10:00:57.403888+00:00",
+  "generated_at": "2026-12-08T11:00:53.978907+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 25
+    "retained_signals": 24
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -371,20 +371,6 @@
       "last_seen": "2026-12-01T15:15:45.255584+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "7c84ce7aaf90dde83ebd1c31a63793a9f0e185049f6124a18898f6fed21ab12f",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪闪充技术意味着什么",
-      "url": "https://www.toutiao.com/trending/7711972395846828553/",
-      "rank": 30,
-      "first_seen": "2026-12-01T09:15:38.415408+00:00",
-      "last_seen": "2026-12-01T10:15:43.404413+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "tech_charging"
       ]
     }
   ]
