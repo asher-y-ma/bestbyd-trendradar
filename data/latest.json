@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-08T07:00:55.408570+00:00",
+  "generated_at": "2026-12-08T08:00:47.818858+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -38,6 +38,11 @@
         "status": "success"
       },
       {
+        "platform_id": "weibo",
+        "name": "微博",
+        "status": "success"
+      },
+      {
         "platform_id": "douyin",
         "name": "抖音",
         "status": "success"
@@ -46,19 +51,27 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "weibo",
-        "name": "微博",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
-    "matched_current": 0,
-    "retained_signals": 24
+    "total_items": 203,
+    "matched_current": 1,
+    "retained_signals": 25
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "80f1fc5f960d86ab7d324d128a1da91e12f85a71e96ded3196edf0e515230959",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪把零下30℃低温舱搬到车展",
+      "url": "https://www.toutiao.com/trending/7716610370353414665/",
+      "rank": 23,
+      "first_seen": "2026-12-08T08:00:47.818858+00:00",
+      "last_seen": "2026-12-08T08:00:47.818858+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "11b485048e64854977ac2408914570159bdd319c3800a0a8d3fd38af6141bc15",
       "platform": "toutiao",
