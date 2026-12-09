@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-09T18:01:01.376378+00:00",
+  "generated_at": "2026-12-09T19:01:00.516978+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -25,6 +25,11 @@
       {
         "platform_id": "thepaper",
         "name": "澎湃新闻",
+        "status": "success"
+      },
+      {
+        "platform_id": "bilibili-hot-search",
+        "name": "bilibili 热搜",
         "status": "success"
       },
       {
@@ -46,15 +51,10 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "bilibili-hot-search",
-        "name": "bilibili 热搜",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
-    "matched_current": 1,
+    "total_items": 203,
+    "matched_current": 0,
     "retained_signals": 18
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
