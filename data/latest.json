@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-09T10:01:17.354995+00:00",
+  "generated_at": "2026-12-09T11:01:02.889214+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,6 +20,11 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
+        "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -46,19 +51,27 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
-        "status": "failed"
       }
     ],
-    "total_items": 183,
-    "matched_current": 0,
+    "total_items": 203,
+    "matched_current": 1,
     "retained_signals": 20
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "5e867c14d0d632c81f704e5d5b8c65405a57343a947e20533a956cd38f2d06aa",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪天神之眼不收额外费用",
+      "url": "https://www.toutiao.com/trending/7716414156043288614/",
+      "rank": 13,
+      "first_seen": "2026-12-09T11:01:02.889214+00:00",
+      "last_seen": "2026-12-09T11:01:02.889214+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "dd88f39e1d9c4376d1a0fd51a58f7ba2bb1fe24ef28a908c2d47c3a17f84c54c",
       "platform": "cls-hot",
@@ -303,19 +316,6 @@
       "rank": 30,
       "first_seen": "2026-12-02T11:15:42.406652+00:00",
       "last_seen": "2026-12-02T11:15:42.406652+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "f89f8b694f4de505f15d485aefa6289f2bfbf5977ddf9355c74e761107bbc66a",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪发文悼念巴菲特",
-      "url": "https://www.toutiao.com/trending/7714536002135736356/",
-      "rank": 26,
-      "first_seen": "2026-12-02T10:15:39.047265+00:00",
-      "last_seen": "2026-12-02T10:15:39.047265+00:00",
       "matched_terms": [
         "brand_byd"
       ]
