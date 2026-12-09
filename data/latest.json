@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-09T13:00:57.567085+00:00",
+  "generated_at": "2026-12-09T14:00:55.537526+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,6 +20,11 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
+        "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -46,16 +51,11 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
-        "status": "failed"
       }
     ],
-    "total_items": 183,
-    "matched_current": 0,
-    "retained_signals": 18
+    "total_items": 203,
+    "matched_current": 1,
+    "retained_signals": 17
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪天神之眼不收额外费用",
       "url": "https://www.toutiao.com/trending/7716414156043288614/",
-      "rank": 25,
+      "rank": 18,
       "first_seen": "2026-12-09T11:01:02.889214+00:00",
-      "last_seen": "2026-12-09T12:00:50.373730+00:00",
+      "last_seen": "2026-12-09T14:00:55.537526+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -277,19 +277,6 @@
       "rank": 11,
       "first_seen": "2026-12-02T10:15:39.047265+00:00",
       "last_seen": "2026-12-02T23:15:41.496203+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "58e16ff4041af0caeeb6646549a4d3ea5c0cadf55fc5eb920687ce5eecd2dee9",
-      "platform": "weibo",
-      "platform_name": "微博",
-      "title": "比亚迪",
-      "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E4%BA%9A%E8%BF%AA",
-      "rank": 16,
-      "first_seen": "2026-12-02T12:15:34.861065+00:00",
-      "last_seen": "2026-12-02T13:15:38.968671+00:00",
       "matched_terms": [
         "brand_byd"
       ]
