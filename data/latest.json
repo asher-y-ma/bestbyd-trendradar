@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-09T05:00:58.006453+00:00",
+  "generated_at": "2026-12-09T06:01:06.437038+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 21
+    "retained_signals": 20
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "财联社热门",
       "title": "【数读IPO】携手比亚迪等知名企业，汽车零部件细分龙头今日申购",
       "url": "https://www.cls.cn/detail/2556806",
-      "rank": 4,
+      "rank": 6,
       "first_seen": "2026-12-09T00:01:04.104128+00:00",
-      "last_seen": "2026-12-09T05:00:58.006453+00:00",
+      "last_seen": "2026-12-09T06:01:06.437038+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -316,19 +316,6 @@
       "rank": 26,
       "first_seen": "2026-12-02T10:15:39.047265+00:00",
       "last_seen": "2026-12-02T10:15:39.047265+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "fd26c275e49c23276abe8dfb6a6040bcacb53465157df32501d5948d79e30144",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "巴菲特曾重仓比亚迪获利超40倍",
-      "url": "https://www.toutiao.com/trending/7714493612222008870/",
-      "rank": 18,
-      "first_seen": "2026-12-02T01:15:42.797285+00:00",
-      "last_seen": "2026-12-02T05:15:37.286138+00:00",
       "matched_terms": [
         "brand_byd"
       ]
