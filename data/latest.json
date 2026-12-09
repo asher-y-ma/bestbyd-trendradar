@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-09T07:01:01.253647+00:00",
+  "generated_at": "2026-12-09T08:01:11.704780+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -25,6 +25,11 @@
       {
         "platform_id": "thepaper",
         "name": "澎湃新闻",
+        "status": "success"
+      },
+      {
+        "platform_id": "bilibili-hot-search",
+        "name": "bilibili 热搜",
         "status": "success"
       },
       {
@@ -46,14 +51,9 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "bilibili-hot-search",
-        "name": "bilibili 热搜",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
+    "total_items": 203,
     "matched_current": 1,
     "retained_signals": 20
   },
@@ -65,9 +65,9 @@
       "platform_name": "财联社热门",
       "title": "【数读IPO】携手比亚迪等知名企业，汽车零部件细分龙头今日申购",
       "url": "https://www.cls.cn/detail/2556806",
-      "rank": 6,
+      "rank": 7,
       "first_seen": "2026-12-09T00:01:04.104128+00:00",
-      "last_seen": "2026-12-09T07:01:01.253647+00:00",
+      "last_seen": "2026-12-09T08:01:11.704780+00:00",
       "matched_terms": [
         "brand_byd"
       ]
