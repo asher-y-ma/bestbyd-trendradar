@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-09T11:01:02.889214+00:00",
+  "generated_at": "2026-12-09T12:00:50.373730+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 20
+    "retained_signals": 18
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪天神之眼不收额外费用",
       "url": "https://www.toutiao.com/trending/7716414156043288614/",
-      "rank": 13,
+      "rank": 25,
       "first_seen": "2026-12-09T11:01:02.889214+00:00",
-      "last_seen": "2026-12-09T11:01:02.889214+00:00",
+      "last_seen": "2026-12-09T12:00:50.373730+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -290,32 +290,6 @@
       "rank": 16,
       "first_seen": "2026-12-02T12:15:34.861065+00:00",
       "last_seen": "2026-12-02T13:15:38.968671+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "ff475b4ac6bada708efdfb3b0b18b28c54350e8b1704d46654f64de96e538d70",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "巴菲特为何持有比亚迪17年",
-      "url": "https://www.toutiao.com/trending/7714612689594486291/",
-      "rank": 24,
-      "first_seen": "2026-12-02T09:15:38.102148+00:00",
-      "last_seen": "2026-12-02T11:15:42.406652+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "4f8748b747297c6908198c1387ca777609b524b5892ecb71aef45dd92ab78ac7",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪获时速120公里L3测试牌照",
-      "url": "https://www.toutiao.com/trending/7714294507831722522/",
-      "rank": 30,
-      "first_seen": "2026-12-02T11:15:42.406652+00:00",
-      "last_seen": "2026-12-02T11:15:42.406652+00:00",
       "matched_terms": [
         "brand_byd"
       ]
