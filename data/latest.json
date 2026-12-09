@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-08T23:00:54.962264+00:00",
+  "generated_at": "2026-12-09T00:01:04.104128+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,11 +20,6 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
-        "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -51,14 +46,32 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
-    "matched_current": 0,
+    "total_items": 183,
+    "matched_current": 1,
     "retained_signals": 21
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "dd88f39e1d9c4376d1a0fd51a58f7ba2bb1fe24ef28a908c2d47c3a17f84c54c",
+      "platform": "cls-hot",
+      "platform_name": "财联社热门",
+      "title": "【数读IPO】携手比亚迪等知名企业，汽车零部件细分龙头今日申购",
+      "url": "https://www.cls.cn/detail/2556806",
+      "rank": 11,
+      "first_seen": "2026-12-09T00:01:04.104128+00:00",
+      "last_seen": "2026-12-09T00:01:04.104128+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "a34b2615fea5271dbfd0760f73e8bda176610b045da2321ad4eeea9d64da2900",
       "platform": "toutiao",
@@ -318,20 +331,6 @@
       "last_seen": "2026-12-02T05:15:37.286138+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "daab082a44811e4bfbef8cbfe361456c76fe1dcf1d4e9a5d1b8500bcae303091",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪方程豹11月销量50258台",
-      "url": "https://www.toutiao.com/trending/7713904002420752420/",
-      "rank": 23,
-      "first_seen": "2026-12-01T14:15:50.250137+00:00",
-      "last_seen": "2026-12-01T23:15:39.230096+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "brand_fangchengbao"
       ]
     }
   ]
