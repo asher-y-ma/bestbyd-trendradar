@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-09T01:00:57.859177+00:00",
+  "generated_at": "2026-12-09T02:01:04.093695+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,13 +10,8 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
-      {
-        "platform_id": "toutiao",
-        "name": "今日头条",
-        "status": "success"
-      },
       {
         "platform_id": "baidu",
         "name": "百度热搜",
@@ -51,10 +46,15 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "toutiao",
+        "name": "今日头条",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
-    "matched_current": 2,
+    "total_items": 173,
+    "matched_current": 1,
     "retained_signals": 21
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
@@ -67,7 +67,7 @@
       "url": "https://www.cls.cn/detail/2556806",
       "rank": 5,
       "first_seen": "2026-12-09T00:01:04.104128+00:00",
-      "last_seen": "2026-12-09T01:00:57.859177+00:00",
+      "last_seen": "2026-12-09T02:01:04.093695+00:00",
       "matched_terms": [
         "brand_byd"
       ]
