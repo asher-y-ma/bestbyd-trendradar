@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-09T23:00:59.343515+00:00",
+  "generated_at": "2026-12-10T00:00:58.168341+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 18
+    "retained_signals": 17
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -277,19 +277,6 @@
       "rank": 29,
       "first_seen": "2026-12-02T18:16:23.645698+00:00",
       "last_seen": "2026-12-03T01:15:42.525076+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "a9b93c6b5005fc873c9fd01ea43fb1c98100544095bf3ef811e141219335ead5",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？",
-      "url": "https://www.zhihu.com/question/2111204635960501276",
-      "rank": 11,
-      "first_seen": "2026-12-02T10:15:39.047265+00:00",
-      "last_seen": "2026-12-02T23:15:41.496203+00:00",
       "matched_terms": [
         "brand_byd"
       ]
