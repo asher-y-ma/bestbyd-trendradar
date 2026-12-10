@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-10T01:01:01.388180+00:00",
+  "generated_at": "2026-12-10T02:01:07.727906+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -43,19 +43,19 @@
         "status": "success"
       },
       {
-        "platform_id": "douyin",
-        "name": "抖音",
-        "status": "success"
-      },
-      {
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "douyin",
+        "name": "抖音",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
+    "total_items": 173,
     "matched_current": 0,
-    "retained_signals": 17
+    "retained_signals": 15
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -251,32 +251,6 @@
       "rank": 28,
       "first_seen": "2026-12-03T01:15:42.525076+00:00",
       "last_seen": "2026-12-03T02:15:42.218617+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "c3c951f60516126ae3b726d26bc0a7d761ae59f77d51ea561e9b03c38a6c99a5",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "方程豹鲨鱼21.68万",
-      "url": "https://www.toutiao.com/trending/7714265872835068425/",
-      "rank": 27,
-      "first_seen": "2026-12-02T15:15:47.090300+00:00",
-      "last_seen": "2026-12-03T01:15:42.525076+00:00",
-      "matched_terms": [
-        "brand_fangchengbao"
-      ]
-    },
-    {
-      "id": "55fb5735204f29ec0b93fd5ee6152fb51ae6ad6dd8dc2d7d69bb1c0ec97010e5",
-      "platform": "baidu",
-      "platform_name": "百度热搜",
-      "title": "比亚迪国内首款皮卡来了",
-      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%9B%BD%E5%86%85%E9%A6%96%E6%AC%BE%E7%9A%AE%E5%8D%A1%E6%9D%A5%E4%BA%86",
-      "rank": 29,
-      "first_seen": "2026-12-02T18:16:23.645698+00:00",
-      "last_seen": "2026-12-03T01:15:42.525076+00:00",
       "matched_terms": [
         "brand_byd"
       ]
