@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-10T23:00:54.432286+00:00",
+  "generated_at": "2026-12-11T00:01:04.297902+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 12
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -200,19 +200,6 @@
       "last_seen": "2026-12-04T06:15:40.152003+00:00",
       "matched_terms": [
         "brand_fangchengbao"
-      ]
-    },
-    {
-      "id": "6a43ae644cb3c16b51879ab9e6787716ad3998ee108578008b44ff24ab347d39",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪高管：中国车市是最好的练兵场",
-      "url": "https://www.toutiao.com/trending/7715037430503444011/",
-      "rank": 30,
-      "first_seen": "2026-12-03T15:15:53.678952+00:00",
-      "last_seen": "2026-12-03T23:15:39.278134+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
