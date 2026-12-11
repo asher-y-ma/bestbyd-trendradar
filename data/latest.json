@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-11T13:01:01.571786+00:00",
+  "generated_at": "2026-12-11T14:00:53.719889+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 8
+    "retained_signals": 7
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -146,19 +146,6 @@
       "rank": 22,
       "first_seen": "2026-12-07T01:15:36.720844+00:00",
       "last_seen": "2026-12-07T02:15:39.364223+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "a46070d699d95e69d1c483f661b1a78ffaa5feb43230f9381c0189675dba06c2",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪在韩国掀起热潮了吗",
-      "url": "https://www.toutiao.com/trending/7713887695941009929/",
-      "rank": 18,
-      "first_seen": "2026-12-04T12:15:40.559130+00:00",
-      "last_seen": "2026-12-04T13:15:41.702165+00:00",
       "matched_terms": [
         "brand_byd"
       ]
