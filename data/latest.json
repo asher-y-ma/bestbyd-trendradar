@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-11T02:01:16.424616+00:00",
+  "generated_at": "2026-12-11T03:01:07.435587+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,11 +10,26 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
         "name": "今日头条",
+        "status": "success"
+      },
+      {
+        "platform_id": "baidu",
+        "name": "百度热搜",
+        "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
+        "status": "success"
+      },
+      {
+        "platform_id": "bilibili-hot-search",
+        "name": "bilibili 热搜",
         "status": "success"
       },
       {
@@ -36,24 +51,9 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "baidu",
-        "name": "百度热搜",
-        "status": "failed"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
-        "status": "failed"
-      },
-      {
-        "platform_id": "bilibili-hot-search",
-        "name": "bilibili 热搜",
-        "status": "failed"
       }
     ],
-    "total_items": 123,
+    "total_items": 203,
     "matched_current": 0,
     "retained_signals": 11
   },
