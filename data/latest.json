@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-13T16:00:49.992436+00:00",
+  "generated_at": "2026-12-13T17:01:07.979857+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,7 +54,7 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
+    "matched_current": 1,
     "retained_signals": 9
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？",
       "url": "https://www.zhihu.com/question/2115418737289589134",
-      "rank": 8,
+      "rank": 7,
       "first_seen": "2026-12-13T15:00:57.949163+00:00",
-      "last_seen": "2026-12-13T16:00:49.992436+00:00",
+      "last_seen": "2026-12-13T17:01:07.979857+00:00",
       "matched_terms": [
         "brand_byd",
         "tech_charging"
