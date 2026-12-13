@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-13T17:01:07.979857+00:00",
+  "generated_at": "2026-12-13T18:00:56.030107+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2115418737289589134",
       "rank": 7,
       "first_seen": "2026-12-13T15:00:57.949163+00:00",
-      "last_seen": "2026-12-13T17:01:07.979857+00:00",
+      "last_seen": "2026-12-13T18:00:56.030107+00:00",
       "matched_terms": [
         "brand_byd",
         "tech_charging"
