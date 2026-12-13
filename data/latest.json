@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-13T01:01:01.624242+00:00",
+  "generated_at": "2026-12-13T02:00:57.714525+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -33,6 +33,11 @@
         "status": "success"
       },
       {
+        "platform_id": "cls-hot",
+        "name": "财联社热门",
+        "status": "success"
+      },
+      {
         "platform_id": "weibo",
         "name": "微博",
         "status": "success"
@@ -46,19 +51,27 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "cls-hot",
-        "name": "财联社热门",
-        "status": "failed"
       }
     ],
-    "total_items": 190,
-    "matched_current": 0,
-    "retained_signals": 7
+    "total_items": 203,
+    "matched_current": 1,
+    "retained_signals": 8
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "be684aa3e05ba9361c09f9a51684f9a66227b4036698c5054c568566ea481f12",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？",
+      "url": "https://www.zhihu.com/question/2110830220714496491",
+      "rank": 19,
+      "first_seen": "2026-12-13T02:00:57.714525+00:00",
+      "last_seen": "2026-12-13T02:00:57.714525+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "e2e01ca43613026c6f7cc0c238a21643144e180b298d74c2f728609a25dad38b",
       "platform": "toutiao",
