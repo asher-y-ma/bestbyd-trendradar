@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-14T13:00:56.591645+00:00",
+  "generated_at": "2026-12-14T14:01:23.899315+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,11 +20,6 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
-        "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -51,11 +46,16 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
+    "total_items": 183,
     "matched_current": 0,
-    "retained_signals": 11
+    "retained_signals": 10
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -186,19 +186,6 @@
       "rank": 17,
       "first_seen": "2026-12-08T08:00:47.818858+00:00",
       "last_seen": "2026-12-08T09:01:03.240412+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "11b485048e64854977ac2408914570159bdd319c3800a0a8d3fd38af6141bc15",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪去年社保缴费超200亿",
-      "url": "https://www.toutiao.com/trending/7716510477857571355/",
-      "rank": 20,
-      "first_seen": "2026-12-07T13:15:40.911777+00:00",
-      "last_seen": "2026-12-07T13:15:40.911777+00:00",
       "matched_terms": [
         "brand_byd"
       ]
