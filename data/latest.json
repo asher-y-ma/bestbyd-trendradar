@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-14T09:01:09.351223+00:00",
+  "generated_at": "2026-12-14T10:01:05.444718+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 10
+    "matched_current": 2,
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,22 @@
       "platform_name": "知乎",
       "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
       "url": "https://www.zhihu.com/question/2115085628043948340",
-      "rank": 4,
+      "rank": 6,
       "first_seen": "2026-12-14T00:00:53.086566+00:00",
-      "last_seen": "2026-12-14T09:01:09.351223+00:00",
+      "last_seen": "2026-12-14T10:01:05.444718+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "6fe41fef514dca1af50eb68feca148ebb7fab614d1c4b0c7110ce4f13137e342",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪将推多款新车型",
+      "url": "https://www.toutiao.com/trending/7719004488690287155/",
+      "rank": 29,
+      "first_seen": "2026-12-14T10:01:05.444718+00:00",
+      "last_seen": "2026-12-14T10:01:05.444718+00:00",
       "matched_terms": [
         "brand_byd"
       ]
