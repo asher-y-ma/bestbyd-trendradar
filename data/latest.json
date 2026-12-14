@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-14T01:00:59.303613+00:00",
+  "generated_at": "2026-12-14T02:01:15.497403+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -60,30 +60,30 @@
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
     {
-      "id": "8aeb89494026cea23c112a7b4ae9884ad43fa7d3199126bc212f0d830a0eff13",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？",
-      "url": "https://www.zhihu.com/question/2115418737289589134",
-      "rank": 1,
-      "first_seen": "2026-12-13T15:00:57.949163+00:00",
-      "last_seen": "2026-12-14T01:00:59.303613+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "tech_charging"
-      ]
-    },
-    {
       "id": "b3bc584dc44bea563fefb56a01ada334a3e7eb9f2163404ab9b8c14c3b9d4bf0",
       "platform": "zhihu",
       "platform_name": "知乎",
       "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
       "url": "https://www.zhihu.com/question/2115085628043948340",
-      "rank": 4,
+      "rank": 3,
       "first_seen": "2026-12-14T00:00:53.086566+00:00",
-      "last_seen": "2026-12-14T01:00:59.303613+00:00",
+      "last_seen": "2026-12-14T02:01:15.497403+00:00",
       "matched_terms": [
         "brand_byd"
+      ]
+    },
+    {
+      "id": "8aeb89494026cea23c112a7b4ae9884ad43fa7d3199126bc212f0d830a0eff13",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？",
+      "url": "https://www.zhihu.com/question/2115418737289589134",
+      "rank": 7,
+      "first_seen": "2026-12-13T15:00:57.949163+00:00",
+      "last_seen": "2026-12-14T02:01:15.497403+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "tech_charging"
       ]
     },
     {
@@ -92,9 +92,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪为何在丰田全球零部件招标中标",
       "url": "https://www.toutiao.com/trending/7718498402824552987/",
-      "rank": 17,
+      "rank": 23,
       "first_seen": "2026-12-14T01:00:59.303613+00:00",
-      "last_seen": "2026-12-14T01:00:59.303613+00:00",
+      "last_seen": "2026-12-14T02:01:15.497403+00:00",
       "matched_terms": [
         "brand_byd"
       ]
