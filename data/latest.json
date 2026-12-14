@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-14T17:00:44.893614+00:00",
+  "generated_at": "2026-12-14T18:00:57.215724+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 10
+    "matched_current": 1,
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "7df69482c65500526bd79b865e96eef0424bc1e24c1c568e1eeaac849c40d4e5",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪全员缴纳五险一金意味着什么",
+      "url": "https://www.toutiao.com/trending/7719165166478167590/",
+      "rank": 7,
+      "first_seen": "2026-12-14T18:00:57.215724+00:00",
+      "last_seen": "2026-12-14T18:00:57.215724+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "b3bc584dc44bea563fefb56a01ada334a3e7eb9f2163404ab9b8c14c3b9d4bf0",
       "platform": "zhihu",
