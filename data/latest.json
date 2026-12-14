@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-14T00:00:53.086566+00:00",
+  "generated_at": "2026-12-14T01:00:59.303613+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,8 +10,13 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
+      {
+        "platform_id": "toutiao",
+        "name": "今日头条",
+        "status": "success"
+      },
       {
         "platform_id": "baidu",
         "name": "百度热搜",
@@ -46,16 +51,11 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "toutiao",
-        "name": "今日头条",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
-    "matched_current": 2,
-    "retained_signals": 10
+    "total_items": 203,
+    "matched_current": 3,
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2115418737289589134",
       "rank": 1,
       "first_seen": "2026-12-13T15:00:57.949163+00:00",
-      "last_seen": "2026-12-14T00:00:53.086566+00:00",
+      "last_seen": "2026-12-14T01:00:59.303613+00:00",
       "matched_terms": [
         "brand_byd",
         "tech_charging"
@@ -81,7 +81,20 @@
       "url": "https://www.zhihu.com/question/2115085628043948340",
       "rank": 4,
       "first_seen": "2026-12-14T00:00:53.086566+00:00",
-      "last_seen": "2026-12-14T00:00:53.086566+00:00",
+      "last_seen": "2026-12-14T01:00:59.303613+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "abe1d9f2aa42cb8b8ad8a0e15ca042f6bf3b5e4194258d672de391d03a1e1b94",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪为何在丰田全球零部件招标中标",
+      "url": "https://www.toutiao.com/trending/7718498402824552987/",
+      "rank": 17,
+      "first_seen": "2026-12-14T01:00:59.303613+00:00",
+      "last_seen": "2026-12-14T01:00:59.303613+00:00",
       "matched_terms": [
         "brand_byd"
       ]
