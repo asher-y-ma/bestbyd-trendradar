@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-14T04:00:55.029303+00:00",
+  "generated_at": "2026-12-14T05:00:58.691091+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
       "url": "https://www.zhihu.com/question/2115085628043948340",
-      "rank": 3,
+      "rank": 1,
       "first_seen": "2026-12-14T00:00:53.086566+00:00",
-      "last_seen": "2026-12-14T04:00:55.029303+00:00",
+      "last_seen": "2026-12-14T05:00:58.691091+00:00",
       "matched_terms": [
         "brand_byd"
       ]
