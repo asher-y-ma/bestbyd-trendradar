@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-15T06:01:14.416710+00:00",
+  "generated_at": "2026-12-15T07:00:48.525823+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,11 +10,16 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
         "name": "今日头条",
+        "status": "success"
+      },
+      {
+        "platform_id": "baidu",
+        "name": "百度热搜",
         "status": "success"
       },
       {
@@ -46,19 +51,27 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "baidu",
-        "name": "百度热搜",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
-    "matched_current": 0,
-    "retained_signals": 11
+    "total_items": 203,
+    "matched_current": 1,
+    "retained_signals": 12
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "cd1c9acda800fc076b81eaf93b1d768e84c6acf79130c35c6d6ec6fa961e329b",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？",
+      "url": "https://www.zhihu.com/question/2115126539155136570",
+      "rank": 7,
+      "first_seen": "2026-12-15T07:00:48.525823+00:00",
+      "last_seen": "2026-12-15T07:00:48.525823+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "7df69482c65500526bd79b865e96eef0424bc1e24c1c568e1eeaac849c40d4e5",
       "platform": "toutiao",
