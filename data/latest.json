@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-15T07:00:48.525823+00:00",
+  "generated_at": "2026-12-15T08:00:57.626470+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -50,15 +50,28 @@
       {
         "platform_id": "zhihu",
         "name": "知乎",
-        "status": "success"
+        "status": "failed"
       }
     ],
-    "total_items": 203,
+    "total_items": 183,
     "matched_current": 1,
-    "retained_signals": 12
+    "retained_signals": 13
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "5b400923f474d72bb06fb566a43b55e375ff62e0d0c8cdf425b2b41866696b90",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪天神之眼保有量突破441万",
+      "url": "https://www.toutiao.com/trending/7718932087658647082/",
+      "rank": 28,
+      "first_seen": "2026-12-15T08:00:57.626470+00:00",
+      "last_seen": "2026-12-15T08:00:57.626470+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "cd1c9acda800fc076b81eaf93b1d768e84c6acf79130c35c6d6ec6fa961e329b",
       "platform": "zhihu",
