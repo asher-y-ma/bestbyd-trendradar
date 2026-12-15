@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-15T13:00:51.569825+00:00",
+  "generated_at": "2026-12-15T14:00:54.545342+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2115126539155136570",
       "rank": 8,
       "first_seen": "2026-12-15T07:00:48.525823+00:00",
-      "last_seen": "2026-12-15T13:00:51.569825+00:00",
+      "last_seen": "2026-12-15T14:00:54.545342+00:00",
       "matched_terms": [
         "brand_byd"
       ]
