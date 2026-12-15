@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-15T09:01:10.072414+00:00",
+  "generated_at": "2026-12-15T10:01:08.723367+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -38,6 +38,11 @@
         "status": "success"
       },
       {
+        "platform_id": "weibo",
+        "name": "微博",
+        "status": "success"
+      },
+      {
         "platform_id": "douyin",
         "name": "抖音",
         "status": "success"
@@ -46,14 +51,9 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "weibo",
-        "name": "微博",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
+    "total_items": 203,
     "matched_current": 2,
     "retained_signals": 12
   },
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？",
       "url": "https://www.zhihu.com/question/2115126539155136570",
-      "rank": 5,
+      "rank": 8,
       "first_seen": "2026-12-15T07:00:48.525823+00:00",
-      "last_seen": "2026-12-15T09:01:10.072414+00:00",
+      "last_seen": "2026-12-15T10:01:08.723367+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,9 +78,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪天神之眼保有量突破441万",
       "url": "https://www.toutiao.com/trending/7718932087658647082/",
-      "rank": 25,
+      "rank": 28,
       "first_seen": "2026-12-15T08:00:57.626470+00:00",
-      "last_seen": "2026-12-15T09:01:10.072414+00:00",
+      "last_seen": "2026-12-15T10:01:08.723367+00:00",
       "matched_terms": [
         "brand_byd"
       ]
