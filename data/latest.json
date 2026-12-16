@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-16T07:00:59.295612+00:00",
+  "generated_at": "2026-12-16T08:01:14.250666+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 12
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -200,19 +200,6 @@
       "rank": 18,
       "first_seen": "2026-12-09T11:01:02.889214+00:00",
       "last_seen": "2026-12-09T14:00:55.537526+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "dd88f39e1d9c4376d1a0fd51a58f7ba2bb1fe24ef28a908c2d47c3a17f84c54c",
-      "platform": "cls-hot",
-      "platform_name": "财联社热门",
-      "title": "【数读IPO】携手比亚迪等知名企业，汽车零部件细分龙头今日申购",
-      "url": "https://www.cls.cn/detail/2556806",
-      "rank": 7,
-      "first_seen": "2026-12-09T00:01:04.104128+00:00",
-      "last_seen": "2026-12-09T08:01:11.704780+00:00",
       "matched_terms": [
         "brand_byd"
       ]
