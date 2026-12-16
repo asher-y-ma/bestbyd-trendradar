@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-16T02:00:58.995103+00:00",
+  "generated_at": "2026-12-16T03:01:03.488712+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,25 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 11
+    "matched_current": 1,
+    "retained_signals": 12
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "6d3b6ae9b819be5a20353c5590db0ceb321cfab148f89e38ff34a72d11700b28",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "博主发布腾势 N9 极寒闪充实测视频遭蔚来投诉，这类汽车实测内容合规边界在哪？",
+      "url": "https://www.zhihu.com/question/2114430947269546484",
+      "rank": 5,
+      "first_seen": "2026-12-16T03:01:03.488712+00:00",
+      "last_seen": "2026-12-16T03:01:03.488712+00:00",
+      "matched_terms": [
+        "brand_denza",
+        "tech_charging"
+      ]
+    },
     {
       "id": "cd1c9acda800fc076b81eaf93b1d768e84c6acf79130c35c6d6ec6fa961e329b",
       "platform": "zhihu",
