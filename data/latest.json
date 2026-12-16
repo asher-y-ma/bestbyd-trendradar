@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-16T00:01:06.844677+00:00",
+  "generated_at": "2026-12-16T01:01:13.828882+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 12
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -199,19 +199,6 @@
       "rank": 7,
       "first_seen": "2026-12-09T00:01:04.104128+00:00",
       "last_seen": "2026-12-09T08:01:11.704780+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "a34b2615fea5271dbfd0760f73e8bda176610b045da2321ad4eeea9d64da2900",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪女将打败多数造车新势力",
-      "url": "https://www.toutiao.com/trending/7716899303922355721/",
-      "rank": 28,
-      "first_seen": "2026-12-08T17:01:08.133988+00:00",
-      "last_seen": "2026-12-09T01:00:57.859177+00:00",
       "matched_terms": [
         "brand_byd"
       ]
