@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-16T03:01:03.488712+00:00",
+  "generated_at": "2026-12-16T04:01:12.689131+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "博主发布腾势 N9 极寒闪充实测视频遭蔚来投诉，这类汽车实测内容合规边界在哪？",
       "url": "https://www.zhihu.com/question/2114430947269546484",
-      "rank": 5,
+      "rank": 15,
       "first_seen": "2026-12-16T03:01:03.488712+00:00",
-      "last_seen": "2026-12-16T03:01:03.488712+00:00",
+      "last_seen": "2026-12-16T04:01:12.689131+00:00",
       "matched_terms": [
         "brand_denza",
         "tech_charging"
