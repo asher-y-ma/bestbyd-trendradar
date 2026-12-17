@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-17T08:01:16.909110+00:00",
+  "generated_at": "2026-12-17T09:00:51.151700+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -25,6 +25,11 @@
       {
         "platform_id": "thepaper",
         "name": "澎湃新闻",
+        "status": "success"
+      },
+      {
+        "platform_id": "bilibili-hot-search",
+        "name": "bilibili 热搜",
         "status": "success"
       },
       {
@@ -46,14 +51,9 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "bilibili-hot-search",
-        "name": "bilibili 热搜",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
+    "total_items": 203,
     "matched_current": 1,
     "retained_signals": 10
   },
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2116304763230876242",
       "rank": 12,
       "first_seen": "2026-12-17T00:01:17.232805+00:00",
-      "last_seen": "2026-12-17T08:01:16.909110+00:00",
+      "last_seen": "2026-12-17T09:00:51.151700+00:00",
       "matched_terms": [
         "brand_byd"
       ]
