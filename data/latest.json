@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-18T07:01:05.866969+00:00",
+  "generated_at": "2026-12-18T08:00:55.706215+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,8 +10,13 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
+      {
+        "platform_id": "toutiao",
+        "name": "今日头条",
+        "status": "success"
+      },
       {
         "platform_id": "baidu",
         "name": "百度热搜",
@@ -46,43 +51,38 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "toutiao",
-        "name": "今日头条",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
+    "total_items": 203,
     "matched_current": 2,
     "retained_signals": 15
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
     {
-      "id": "5228047dd37d882e3a177acd157f1390696ef3b25541badb112786910ead2321",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "如何看待腾势 Z 纽北取得 6 分 50 秒 964 成绩，跻身最速量产电动车？",
-      "url": "https://www.zhihu.com/question/2116933238664979301",
-      "rank": 4,
-      "first_seen": "2026-12-18T07:01:05.866969+00:00",
-      "last_seen": "2026-12-18T07:01:05.866969+00:00",
-      "matched_terms": [
-        "brand_denza"
-      ]
-    },
-    {
       "id": "12c92d30556ca41db12e2e1c080192cb99fcee73d439a61163167dd0a202219e",
       "platform": "cls-hot",
       "platform_name": "财联社热门",
       "title": "【数读IPO】携手比亚迪等知名企业，汽车零部件细分龙头今日上市",
       "url": "https://www.cls.cn/detail/2565541",
-      "rank": 8,
+      "rank": 7,
       "first_seen": "2026-12-18T01:01:12.965571+00:00",
-      "last_seen": "2026-12-18T07:01:05.866969+00:00",
+      "last_seen": "2026-12-18T08:00:55.706215+00:00",
       "matched_terms": [
         "brand_byd"
+      ]
+    },
+    {
+      "id": "5228047dd37d882e3a177acd157f1390696ef3b25541badb112786910ead2321",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "如何看待腾势 Z 纽北取得 6 分 50 秒 964 成绩，跻身最速量产电动车？",
+      "url": "https://www.zhihu.com/question/2116933238664979301",
+      "rank": 12,
+      "first_seen": "2026-12-18T07:01:05.866969+00:00",
+      "last_seen": "2026-12-18T08:00:55.706215+00:00",
+      "matched_terms": [
+        "brand_denza"
       ]
     },
     {
