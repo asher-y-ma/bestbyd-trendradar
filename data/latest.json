@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-18T04:01:13.380434+00:00",
+  "generated_at": "2026-12-18T05:01:02.402295+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,7 +54,7 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 3,
+    "matched_current": 2,
     "retained_signals": 14
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
@@ -65,9 +65,9 @@
       "platform_name": "财联社热门",
       "title": "【数读IPO】携手比亚迪等知名企业，汽车零部件细分龙头今日上市",
       "url": "https://www.cls.cn/detail/2565541",
-      "rank": 8,
+      "rank": 7,
       "first_seen": "2026-12-18T01:01:12.965571+00:00",
-      "last_seen": "2026-12-18T04:01:13.380434+00:00",
+      "last_seen": "2026-12-18T05:01:02.402295+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,9 +78,9 @@
       "platform_name": "知乎",
       "title": "如何评价 9.69 万起售的比亚迪第三代秦 PLUS EV，没有二代刀片电池能卖得动吗？",
       "url": "https://www.zhihu.com/question/2116465742245782097",
-      "rank": 13,
+      "rank": 17,
       "first_seen": "2026-12-18T00:01:06.277982+00:00",
-      "last_seen": "2026-12-18T04:01:13.380434+00:00",
+      "last_seen": "2026-12-18T05:01:02.402295+00:00",
       "matched_terms": [
         "brand_byd",
         "model_qin",
