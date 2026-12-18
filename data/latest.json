@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-18T08:00:55.706215+00:00",
+  "generated_at": "2026-12-18T09:01:09.892159+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -67,7 +67,7 @@
       "url": "https://www.cls.cn/detail/2565541",
       "rank": 7,
       "first_seen": "2026-12-18T01:01:12.965571+00:00",
-      "last_seen": "2026-12-18T08:00:55.706215+00:00",
+      "last_seen": "2026-12-18T09:01:09.892159+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,9 +78,9 @@
       "platform_name": "知乎",
       "title": "如何看待腾势 Z 纽北取得 6 分 50 秒 964 成绩，跻身最速量产电动车？",
       "url": "https://www.zhihu.com/question/2116933238664979301",
-      "rank": 12,
+      "rank": 16,
       "first_seen": "2026-12-18T07:01:05.866969+00:00",
-      "last_seen": "2026-12-18T08:00:55.706215+00:00",
+      "last_seen": "2026-12-18T09:01:09.892159+00:00",
       "matched_terms": [
         "brand_denza"
       ]
