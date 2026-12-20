@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-20T11:00:50.880491+00:00",
+  "generated_at": "2026-12-20T12:01:08.819170+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？",
       "url": "https://www.zhihu.com/question/2116843018527438646",
-      "rank": 19,
+      "rank": 20,
       "first_seen": "2026-12-20T00:57:57.212972+00:00",
-      "last_seen": "2026-12-20T11:00:50.880491+00:00",
+      "last_seen": "2026-12-20T12:01:08.819170+00:00",
       "matched_terms": [
         "brand_byd"
       ]
