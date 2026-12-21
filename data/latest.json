@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-21T10:01:25.950169+00:00",
+  "generated_at": "2026-12-21T11:01:14.362988+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -67,7 +67,7 @@
       "url": "https://www.cls.cn/detail/2567624",
       "rank": 11,
       "first_seen": "2026-12-21T09:01:08.156384+00:00",
-      "last_seen": "2026-12-21T10:01:25.950169+00:00",
+      "last_seen": "2026-12-21T11:01:14.362988+00:00",
       "matched_terms": [
         "brand_byd"
       ]
