@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-21T13:00:54.169193+00:00",
+  "generated_at": "2026-12-21T14:01:11.710335+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "财联社热门",
       "title": "1-11月汽车销量前十企业公布：比亚迪、上汽、吉利、一汽、奇瑞位列前五",
       "url": "https://www.cls.cn/detail/2567624",
-      "rank": 13,
+      "rank": 10,
       "first_seen": "2026-12-21T09:01:08.156384+00:00",
-      "last_seen": "2026-12-21T13:00:54.169193+00:00",
+      "last_seen": "2026-12-21T14:01:11.710335+00:00",
       "matched_terms": [
         "brand_byd"
       ]
