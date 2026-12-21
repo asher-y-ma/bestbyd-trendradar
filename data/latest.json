@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-21T04:00:51.602272+00:00",
+  "generated_at": "2026-12-21T05:01:04.684804+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "方程豹钛6测试车最新谍照曝光",
       "url": "https://www.toutiao.com/trending/7720969587256295465/",
-      "rank": 13,
+      "rank": 20,
       "first_seen": "2026-12-21T04:00:51.602272+00:00",
-      "last_seen": "2026-12-21T04:00:51.602272+00:00",
+      "last_seen": "2026-12-21T05:01:04.684804+00:00",
       "matched_terms": [
         "brand_fangchengbao"
       ]
