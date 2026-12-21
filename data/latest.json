@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-21T09:01:08.156384+00:00",
+  "generated_at": "2026-12-21T10:01:25.950169+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 15
+    "retained_signals": 13
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "财联社热门",
       "title": "1-11月汽车销量前十企业公布：比亚迪、上汽、吉利、一汽、奇瑞位列前五",
       "url": "https://www.cls.cn/detail/2567624",
-      "rank": 12,
+      "rank": 11,
       "first_seen": "2026-12-21T09:01:08.156384+00:00",
-      "last_seen": "2026-12-21T09:01:08.156384+00:00",
+      "last_seen": "2026-12-21T10:01:25.950169+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -227,32 +227,6 @@
       "rank": 25,
       "first_seen": "2026-12-14T18:00:57.215724+00:00",
       "last_seen": "2026-12-15T00:01:22.214332+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "b3bc584dc44bea563fefb56a01ada334a3e7eb9f2163404ab9b8c14c3b9d4bf0",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
-      "url": "https://www.zhihu.com/question/2115085628043948340",
-      "rank": 6,
-      "first_seen": "2026-12-14T00:00:53.086566+00:00",
-      "last_seen": "2026-12-14T10:01:05.444718+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "6fe41fef514dca1af50eb68feca148ebb7fab614d1c4b0c7110ce4f13137e342",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪将推多款新车型",
-      "url": "https://www.toutiao.com/trending/7719004488690287155/",
-      "rank": 29,
-      "first_seen": "2026-12-14T10:01:05.444718+00:00",
-      "last_seen": "2026-12-14T10:01:05.444718+00:00",
       "matched_terms": [
         "brand_byd"
       ]
