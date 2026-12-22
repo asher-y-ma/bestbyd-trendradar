@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-22T05:01:05.114191+00:00",
+  "generated_at": "2026-12-22T06:01:10.079252+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,16 +10,11 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
         "name": "今日头条",
-        "status": "success"
-      },
-      {
-        "platform_id": "baidu",
-        "name": "百度热搜",
         "status": "success"
       },
       {
@@ -51,14 +46,32 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "baidu",
+        "name": "百度热搜",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 12
+    "total_items": 173,
+    "matched_current": 1,
+    "retained_signals": 13
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "c8e238d50705220721a1e49e826de64f150d678a1bc10487f07e4fb4948df188",
+      "platform": "bilibili-hot-search",
+      "platform_name": "bilibili 热搜",
+      "title": "比亚迪联手威廉姆斯或收购小红牛",
+      "url": "https://search.bilibili.com/all?keyword=%E6%AF%94%E4%BA%9A%E8%BF%AA%E8%81%94%E6%89%8B%E5%A8%81%E5%BB%89%E5%A7%86%E6%96%AF%E6%88%96%E6%94%B6%E8%B4%AD%E5%B0%8F%E7%BA%A2%E7%89%9B",
+      "rank": 28,
+      "first_seen": "2026-12-22T06:01:10.079252+00:00",
+      "last_seen": "2026-12-22T06:01:10.079252+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "b7e2e2f8f2fbc1045acc043a1315c1e1a76c2000dcf5e51e76b18d8bfe496aa6",
       "platform": "cls-hot",
