@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-22T15:00:56.508948+00:00",
+  "generated_at": "2026-12-22T16:01:02.572624+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "如何看待比亚迪「西安号」4472 台新车运抵西班牙港口，卸货 6 天后遭遇风暴海浪侵袭起火受损严重？",
       "url": "https://www.zhihu.com/question/2118424947232093620",
-      "rank": 5,
+      "rank": 6,
       "first_seen": "2026-12-22T11:00:59.328126+00:00",
-      "last_seen": "2026-12-22T15:00:56.508948+00:00",
+      "last_seen": "2026-12-22T16:01:02.572624+00:00",
       "matched_terms": [
         "brand_byd"
       ]
