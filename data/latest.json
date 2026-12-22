@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-22T19:01:07.972969+00:00",
+  "generated_at": "2026-12-22T20:01:04.313006+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 13
+    "retained_signals": 12
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2118424947232093620",
       "rank": 5,
       "first_seen": "2026-12-22T11:00:59.328126+00:00",
-      "last_seen": "2026-12-22T19:01:07.972969+00:00",
+      "last_seen": "2026-12-22T20:01:04.313006+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -216,19 +216,6 @@
       "matched_terms": [
         "brand_denza",
         "tech_charging"
-      ]
-    },
-    {
-      "id": "cd1c9acda800fc076b81eaf93b1d768e84c6acf79130c35c6d6ec6fa961e329b",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？",
-      "url": "https://www.zhihu.com/question/2115126539155136570",
-      "rank": 14,
-      "first_seen": "2026-12-15T07:00:48.525823+00:00",
-      "last_seen": "2026-12-15T20:00:57.049757+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
