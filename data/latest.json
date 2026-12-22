@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-22T10:01:09.711603+00:00",
+  "generated_at": "2026-12-22T11:00:59.328126+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,11 +20,6 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
-        "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -51,14 +46,32 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 12
+    "total_items": 183,
+    "matched_current": 1,
+    "retained_signals": 13
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "807993695392136d71e6ab172a426bf0d3a480200db2e772405f93e5a61d0f61",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "如何看待比亚迪「西安号」4472 台新车运抵西班牙港口，卸货 6 天后遭遇风暴海浪侵袭起火受损严重？",
+      "url": "https://www.zhihu.com/question/2118424947232093620",
+      "rank": 9,
+      "first_seen": "2026-12-22T11:00:59.328126+00:00",
+      "last_seen": "2026-12-22T11:00:59.328126+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "c8e238d50705220721a1e49e826de64f150d678a1bc10487f07e4fb4948df188",
       "platform": "bilibili-hot-search",
