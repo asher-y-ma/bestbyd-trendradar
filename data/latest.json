@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-23T11:01:02.052832+00:00",
+  "generated_at": "2026-12-23T12:01:05.201906+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -43,22 +43,36 @@
         "status": "success"
       },
       {
-        "platform_id": "douyin",
-        "name": "抖音",
-        "status": "success"
-      },
-      {
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "douyin",
+        "name": "抖音",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 11
+    "total_items": 173,
+    "matched_current": 1,
+    "retained_signals": 12
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "014dc56fa8dc4ee30e632fa2cf437c2fef6487e4395974064ebeb85e71e9e304",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "消息称比亚迪将发布闪充新技术",
+      "url": "https://www.toutiao.com/trending/7722387617093812250/",
+      "rank": 17,
+      "first_seen": "2026-12-23T12:01:05.201906+00:00",
+      "last_seen": "2026-12-23T12:01:05.201906+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "tech_charging"
+      ]
+    },
     {
       "id": "807993695392136d71e6ab172a426bf0d3a480200db2e772405f93e5a61d0f61",
       "platform": "zhihu",
