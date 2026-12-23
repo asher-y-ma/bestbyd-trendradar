@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-23T04:01:21.267055+00:00",
+  "generated_at": "2026-12-23T05:01:07.482340+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -15,6 +15,11 @@
       {
         "platform_id": "toutiao",
         "name": "今日头条",
+        "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -46,14 +51,9 @@
         "platform_id": "baidu",
         "name": "百度热搜",
         "status": "failed"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
-        "status": "failed"
       }
     ],
-    "total_items": 153,
+    "total_items": 173,
     "matched_current": 0,
     "retained_signals": 11
   },
