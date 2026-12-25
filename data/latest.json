@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-25T04:01:22.412545+00:00",
+  "generated_at": "2026-12-25T05:01:12.393598+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,6 +20,11 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
+        "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -46,19 +51,27 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
-        "status": "failed"
       }
     ],
-    "total_items": 183,
-    "matched_current": 0,
+    "total_items": 203,
+    "matched_current": 1,
     "retained_signals": 10
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "6a8847d4ed38fccefc28b5bd75650ed7f25d1dde388d1cfb62b468db676ed5ce",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "方程豹累计销量突破70万辆",
+      "url": "https://www.toutiao.com/trending/7722329466109820954/",
+      "rank": 7,
+      "first_seen": "2026-12-25T05:01:12.393598+00:00",
+      "last_seen": "2026-12-25T05:01:12.393598+00:00",
+      "matched_terms": [
+        "brand_fangchengbao"
+      ]
+    },
     {
       "id": "9244068402721f73eb27bb9ba9ed9c941b7f9222714dfc43f3bf8129dab01350",
       "platform": "bilibili-hot-search",
@@ -175,21 +188,6 @@
       "last_seen": "2026-12-18T09:01:09.892159+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "87bfa641c547dd607e4e03a90513a458434a21601948fc6606de559eeb674c79",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "如何评价 9.69 万起售的比亚迪第三代秦 PLUS EV，没有二代刀片电池能卖得动吗？",
-      "url": "https://www.zhihu.com/question/2116465742245782097",
-      "rank": 17,
-      "first_seen": "2026-12-18T00:01:06.277982+00:00",
-      "last_seen": "2026-12-18T05:01:02.402295+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "model_qin",
-        "tech_battery"
       ]
     }
   ]
