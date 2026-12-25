@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-25T03:01:02.232822+00:00",
+  "generated_at": "2026-12-25T04:01:22.412545+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,11 +20,6 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
-        "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -51,11 +46,16 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
+    "total_items": 183,
     "matched_current": 0,
-    "retained_signals": 11
+    "retained_signals": 10
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -190,19 +190,6 @@
         "brand_byd",
         "model_qin",
         "tech_battery"
-      ]
-    },
-    {
-      "id": "768822dd43ee095f83bd57b071f0b48a84b3db6b853fed3f37c9f6242d548683",
-      "platform": "weibo",
-      "platform_name": "微博",
-      "title": "巴西网友震惊满街比亚迪和苹果",
-      "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%A5%BF%E7%BD%91%E5%8F%8B%E9%9C%87%E6%83%8A%E6%BB%A1%E8%A1%97%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%92%8C%E8%8B%B9%E6%9E%9C",
-      "rank": 28,
-      "first_seen": "2026-12-18T03:01:10.228916+00:00",
-      "last_seen": "2026-12-18T04:01:13.380434+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
