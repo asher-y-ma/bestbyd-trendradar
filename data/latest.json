@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-25T09:01:15.503975+00:00",
+  "generated_at": "2026-12-25T10:01:09.696699+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 10
+    "matched_current": 0,
+    "retained_signals": 9
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -175,19 +175,6 @@
       "last_seen": "2026-12-20T12:01:08.819170+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "5228047dd37d882e3a177acd157f1390696ef3b25541badb112786910ead2321",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "如何看待腾势 Z 纽北取得 6 分 50 秒 964 成绩，跻身最速量产电动车？",
-      "url": "https://www.zhihu.com/question/2116933238664979301",
-      "rank": 13,
-      "first_seen": "2026-12-18T07:01:05.866969+00:00",
-      "last_seen": "2026-12-18T10:01:09.187259+00:00",
-      "matched_terms": [
-        "brand_denza"
       ]
     }
   ]
