@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-25T07:01:08.788433+00:00",
+  "generated_at": "2026-12-25T08:01:17.954431+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 10
+    "matched_current": 1,
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "e2b2c719aa7150257744db9f81bb0fe5048154f05ee32ba12d5fde5a58d20216",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪钛7欧盟禁售英国开卖",
+      "url": "https://www.toutiao.com/trending/7722891723986370614/",
+      "rank": 26,
+      "first_seen": "2026-12-25T08:01:17.954431+00:00",
+      "last_seen": "2026-12-25T08:01:17.954431+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "6a8847d4ed38fccefc28b5bd75650ed7f25d1dde388d1cfb62b468db676ed5ce",
       "platform": "toutiao",
