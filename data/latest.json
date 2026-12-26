@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-26T08:01:15.487412+00:00",
+  "generated_at": "2026-12-26T09:01:07.337823+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,10 +55,24 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 11
+    "retained_signals": 12
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "d4e4d7d58a5475c1145d374eac811882ee71da73176ea40bd5e6329cc599d719",
+      "platform": "weibo",
+      "platform_name": "微博",
+      "title": "比亚迪闪充覆盖国内近一半高速服务区",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AF%94%E4%BA%9A%E8%BF%AA%E9%97%AA%E5%85%85%E8%A6%86%E7%9B%96%E5%9B%BD%E5%86%85%E8%BF%91%E4%B8%80%E5%8D%8A%E9%AB%98%E9%80%9F%E6%9C%8D%E5%8A%A1%E5%8C%BA%23",
+      "rank": 30,
+      "first_seen": "2026-12-26T09:01:07.337823+00:00",
+      "last_seen": "2026-12-26T09:01:07.337823+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "tech_charging"
+      ]
+    },
     {
       "id": "a8a051f062cd8132865d486ca8cee8fad15a840eb4a6b1b3808a388580c7d802",
       "platform": "toutiao",
