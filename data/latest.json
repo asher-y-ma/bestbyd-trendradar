@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-26T07:00:57.596727+00:00",
+  "generated_at": "2026-12-26T08:01:15.487412+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,11 +10,16 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
         "name": "今日头条",
+        "status": "success"
+      },
+      {
+        "platform_id": "baidu",
+        "name": "百度热搜",
         "status": "success"
       },
       {
@@ -46,19 +51,28 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "baidu",
-        "name": "百度热搜",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
-    "matched_current": 0,
-    "retained_signals": 10
+    "total_items": 203,
+    "matched_current": 1,
+    "retained_signals": 11
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "a8a051f062cd8132865d486ca8cee8fad15a840eb4a6b1b3808a388580c7d802",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪第3000座闪充高速站落成",
+      "url": "https://www.toutiao.com/trending/7722653686832385572/",
+      "rank": 23,
+      "first_seen": "2026-12-26T08:01:15.487412+00:00",
+      "last_seen": "2026-12-26T08:01:15.487412+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "tech_charging"
+      ]
+    },
     {
       "id": "0f0e2ce75608d31c42c986452fc92c51c7d31a4015b5cbc2756fb69c577c0929",
       "platform": "zhihu",
