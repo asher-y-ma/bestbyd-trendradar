@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-27T15:01:08.070883+00:00",
+  "generated_at": "2026-12-27T16:01:19.266240+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
-    "retained_signals": 16
+    "matched_current": 3,
+    "retained_signals": 17
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2119764834745049797",
       "rank": 2,
       "first_seen": "2026-12-27T13:01:04.708750+00:00",
-      "last_seen": "2026-12-27T15:01:08.070883+00:00",
+      "last_seen": "2026-12-27T16:01:19.266240+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -80,7 +80,20 @@
       "url": "https://www.toutiao.com/trending/7723969674648273418/",
       "rank": 6,
       "first_seen": "2026-12-27T15:01:08.070883+00:00",
-      "last_seen": "2026-12-27T15:01:08.070883+00:00",
+      "last_seen": "2026-12-27T16:01:19.266240+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "34e08e640e82e6658af2fdcc037d1ec9fe45cd58d9457ca06023454182b0c8cd",
+      "platform": "weibo",
+      "platform_name": "微博",
+      "title": "比亚迪智能化发布会",
+      "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E4%BA%9A%E8%BF%AA%E6%99%BA%E8%83%BD%E5%8C%96%E5%8F%91%E5%B8%83%E4%BC%9A",
+      "rank": 8,
+      "first_seen": "2026-12-27T16:01:19.266240+00:00",
+      "last_seen": "2026-12-27T16:01:19.266240+00:00",
       "matched_terms": [
         "brand_byd"
       ]
