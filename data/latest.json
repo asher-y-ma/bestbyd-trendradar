@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-27T19:01:01.373893+00:00",
+  "generated_at": "2026-12-27T20:00:59.368098+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2119764834745049797",
       "rank": 2,
       "first_seen": "2026-12-27T13:01:04.708750+00:00",
-      "last_seen": "2026-12-27T19:01:01.373893+00:00",
+      "last_seen": "2026-12-27T20:00:59.368098+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -80,7 +80,7 @@
       "url": "https://www.toutiao.com/trending/7723969674648273418/",
       "rank": 6,
       "first_seen": "2026-12-27T15:01:08.070883+00:00",
-      "last_seen": "2026-12-27T19:01:01.373893+00:00",
+      "last_seen": "2026-12-27T20:00:59.368098+00:00",
       "matched_terms": [
         "brand_byd"
       ]
