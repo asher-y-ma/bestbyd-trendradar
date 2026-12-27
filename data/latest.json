@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-27T11:01:09.573048+00:00",
+  "generated_at": "2026-12-27T12:01:18.765278+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 15
+    "retained_signals": 14
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -245,19 +245,6 @@
       "last_seen": "2026-12-21T05:01:04.684804+00:00",
       "matched_terms": [
         "brand_fangchengbao"
-      ]
-    },
-    {
-      "id": "60952d2c10fb612bbc9f82b1427c293f490fafc4669f6a86053dd932e4862753",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？",
-      "url": "https://www.zhihu.com/question/2116843018527438646",
-      "rank": 20,
-      "first_seen": "2026-12-20T00:57:57.212972+00:00",
-      "last_seen": "2026-12-20T12:01:08.819170+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
