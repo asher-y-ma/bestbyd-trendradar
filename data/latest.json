@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-27T04:01:19.026239+00:00",
+  "generated_at": "2026-12-27T05:01:11.305819+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,39 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 13
+    "matched_current": 2,
+    "retained_signals": 15
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "a48dde1a02882719f020ddc82467cb118321bf89b97f85a5d5cd266b207e856e",
+      "platform": "baidu",
+      "platform_name": "百度热搜",
+      "title": "比亚迪第3000座闪充高速站",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E7%AC%AC3000%E5%BA%A7%E9%97%AA%E5%85%85%E9%AB%98%E9%80%9F%E7%AB%99",
+      "rank": 7,
+      "first_seen": "2026-12-27T05:01:11.305819+00:00",
+      "last_seen": "2026-12-27T05:01:11.305819+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "tech_charging"
+      ]
+    },
+    {
+      "id": "a4541ee8255dc47405672bccdac303baa7cac97412d95c1d4c1d1a51d9953ee8",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪闪充12纵12横网络成型",
+      "url": "https://www.toutiao.com/trending/7722732453207326783/",
+      "rank": 25,
+      "first_seen": "2026-12-27T05:01:11.305819+00:00",
+      "last_seen": "2026-12-27T05:01:11.305819+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "tech_charging"
+      ]
+    },
     {
       "id": "4846bb69261a4410422c7e90fec6a3165e5f28dda17f008ad0f42e009a014b14",
       "platform": "toutiao",
