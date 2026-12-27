@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-27T12:01:18.765278+00:00",
+  "generated_at": "2026-12-27T13:01:04.708750+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 14
+    "matched_current": 1,
+    "retained_signals": 15
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "85b8ddf13d4781ba68f3612fa20952ae832bfd443e3941021d078bd476cc6740",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "比亚迪于 12 月 27 日 19:00 举行智能化发布会，有哪些值得关注的亮点？",
+      "url": "https://www.zhihu.com/question/2119764834745049797",
+      "rank": 16,
+      "first_seen": "2026-12-27T13:01:04.708750+00:00",
+      "last_seen": "2026-12-27T13:01:04.708750+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "a4541ee8255dc47405672bccdac303baa7cac97412d95c1d4c1d1a51d9953ee8",
       "platform": "toutiao",
