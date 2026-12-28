@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-28T03:01:09.178046+00:00",
+  "generated_at": "2026-12-28T04:00:57.114523+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -33,6 +33,11 @@
         "status": "success"
       },
       {
+        "platform_id": "cls-hot",
+        "name": "财联社热门",
+        "status": "success"
+      },
+      {
         "platform_id": "weibo",
         "name": "微博",
         "status": "success"
@@ -46,16 +51,11 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "cls-hot",
-        "name": "财联社热门",
-        "status": "failed"
       }
     ],
-    "total_items": 190,
-    "matched_current": 3,
-    "retained_signals": 20
+    "total_items": 203,
+    "matched_current": 4,
+    "retained_signals": 22
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2120565150449264184",
       "rank": 7,
       "first_seen": "2026-12-28T01:01:16.155614+00:00",
-      "last_seen": "2026-12-28T03:01:09.178046+00:00",
+      "last_seen": "2026-12-28T04:00:57.114523+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,9 +78,35 @@
       "platform_name": "知乎",
       "title": "如何评价比亚迪天神之眼 C 的准城市领航 12 月陆续全量推送，300 万辆老车主这次能真正用上吗？",
       "url": "https://www.zhihu.com/question/2120606149661741362",
-      "rank": 12,
+      "rank": 11,
       "first_seen": "2026-12-28T01:01:16.155614+00:00",
-      "last_seen": "2026-12-28T03:01:09.178046+00:00",
+      "last_seen": "2026-12-28T04:00:57.114523+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "6de8fe362eaf534e54ed31a61654280b6573c555d651993b1b0d316a830b77af",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪：L3有望2028年公告上牌",
+      "url": "https://www.toutiao.com/trending/7717133749548502562/",
+      "rank": 13,
+      "first_seen": "2026-12-28T04:00:57.114523+00:00",
+      "last_seen": "2026-12-28T04:00:57.114523+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "2aada6e7b0f467a76d92d32d633ed54120ec2b40d9fadc12b773372c7e176791",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "王传福要求比亚迪高管不评价同行",
+      "url": "https://www.toutiao.com/trending/7724164238213956105/",
+      "rank": 21,
+      "first_seen": "2026-12-28T04:00:57.114523+00:00",
+      "last_seen": "2026-12-28T04:00:57.114523+00:00",
       "matched_terms": [
         "brand_byd"
       ]
