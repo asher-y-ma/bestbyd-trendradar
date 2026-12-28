@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-28T11:01:07.590375+00:00",
+  "generated_at": "2026-12-28T12:00:49.544758+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,20 +54,33 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 3,
-    "retained_signals": 26
+    "matched_current": 4,
+    "retained_signals": 28
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "585acdcdcc00f430e02e31219bf1ecb5db56bfc671ca144f10554d48a0f1ba08",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪为什么选择智驾免费",
+      "url": "https://www.toutiao.com/trending/7724296225721159222/",
+      "rank": 9,
+      "first_seen": "2026-12-28T12:00:49.544758+00:00",
+      "last_seen": "2026-12-28T12:00:49.544758+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "aa0528cd4b460bf3563d66d3c7d5d023ddd8dc256ae0602eb7bc69c85fc631c7",
       "platform": "zhihu",
       "platform_name": "知乎",
       "title": "比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？",
       "url": "https://www.zhihu.com/question/2120565150449264184",
-      "rank": 2,
+      "rank": 10,
       "first_seen": "2026-12-28T01:01:16.155614+00:00",
-      "last_seen": "2026-12-28T11:01:07.590375+00:00",
+      "last_seen": "2026-12-28T12:00:49.544758+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,12 +91,25 @@
       "platform_name": "知乎",
       "title": "如何理解比亚迪表示，当下销售的 L3 级架构车未来也无法通过 OTA 升级至 L3 级？",
       "url": "https://www.zhihu.com/question/2120793174608310646",
-      "rank": 17,
+      "rank": 13,
       "first_seen": "2026-12-28T11:01:07.590375+00:00",
-      "last_seen": "2026-12-28T11:01:07.590375+00:00",
+      "last_seen": "2026-12-28T12:00:49.544758+00:00",
       "matched_terms": [
         "brand_byd",
         "tech_ota"
+      ]
+    },
+    {
+      "id": "bc50de2d434560d7cc73db30f269f2058e6086e050551717ebe16db6f8f212c9",
+      "platform": "baidu",
+      "platform_name": "百度热搜",
+      "title": "比亚迪副总回应福特的中国电车威胁论",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%89%AF%E6%80%BB%E5%9B%9E%E5%BA%94%E7%A6%8F%E7%89%B9%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%94%B5%E8%BD%A6%E5%A8%81%E8%83%81%E8%AE%BA",
+      "rank": 18,
+      "first_seen": "2026-12-28T12:00:49.544758+00:00",
+      "last_seen": "2026-12-28T12:00:49.544758+00:00",
+      "matched_terms": [
+        "brand_byd"
       ]
     },
     {
