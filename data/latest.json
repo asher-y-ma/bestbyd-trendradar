@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-28T08:01:25.317016+00:00",
+  "generated_at": "2026-12-28T09:00:57.630899+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 4,
-    "retained_signals": 24
+    "matched_current": 3,
+    "retained_signals": 25
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,33 @@
       "url": "https://www.zhihu.com/question/2120565150449264184",
       "rank": 2,
       "first_seen": "2026-12-28T01:01:16.155614+00:00",
-      "last_seen": "2026-12-28T08:01:25.317016+00:00",
+      "last_seen": "2026-12-28T09:00:57.630899+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "d8a1e415b22156bf3837c96b6722730fb202c16c96472f873781616f9111fa67",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "李柯回应马斯克曾嘲笑比亚迪",
+      "url": "https://www.toutiao.com/trending/7723624613401460790/",
+      "rank": 6,
+      "first_seen": "2026-12-28T09:00:57.630899+00:00",
+      "last_seen": "2026-12-28T09:00:57.630899+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "e56428ce2d63ea645531c408f7a67a12e70679e24046073a07c077451ebe9607",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "如何评价比亚迪天神之眼 C 的准城市领航 12 月陆续全量推送，300 万辆老车主这次能真正用上吗？",
+      "url": "https://www.zhihu.com/question/2120606149661741362",
+      "rank": 19,
+      "first_seen": "2026-12-28T01:01:16.155614+00:00",
+      "last_seen": "2026-12-28T09:00:57.630899+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -80,19 +106,6 @@
       "url": "https://www.cls.cn/detail/2573784",
       "rank": 9,
       "first_seen": "2026-12-28T05:01:09.398916+00:00",
-      "last_seen": "2026-12-28T08:01:25.317016+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "e56428ce2d63ea645531c408f7a67a12e70679e24046073a07c077451ebe9607",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "如何评价比亚迪天神之眼 C 的准城市领航 12 月陆续全量推送，300 万辆老车主这次能真正用上吗？",
-      "url": "https://www.zhihu.com/question/2120606149661741362",
-      "rank": 11,
-      "first_seen": "2026-12-28T01:01:16.155614+00:00",
       "last_seen": "2026-12-28T08:01:25.317016+00:00",
       "matched_terms": [
         "brand_byd"
