@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-27T23:00:47.257315+00:00",
+  "generated_at": "2026-12-28T00:01:14.998026+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -25,11 +25,6 @@
       {
         "platform_id": "thepaper",
         "name": "澎湃新闻",
-        "status": "success"
-      },
-      {
-        "platform_id": "bilibili-hot-search",
-        "name": "bilibili 热搜",
         "status": "success"
       },
       {
@@ -51,23 +46,28 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "bilibili-hot-search",
+        "name": "bilibili 热搜",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
+    "total_items": 173,
     "matched_current": 2,
-    "retained_signals": 17
+    "retained_signals": 18
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
     {
-      "id": "85b8ddf13d4781ba68f3612fa20952ae832bfd443e3941021d078bd476cc6740",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "比亚迪于 12 月 27 日 19:00 举行智能化发布会，有哪些值得关注的亮点？",
-      "url": "https://www.zhihu.com/question/2119764834745049797",
-      "rank": 4,
-      "first_seen": "2026-12-27T13:01:04.708750+00:00",
-      "last_seen": "2026-12-27T23:00:47.257315+00:00",
+      "id": "c83d22670abdf7f8e3081235c1525770c9198b5327107e692b9b1a547ebb4307",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪副总裁称未来汽车是具身智能",
+      "url": "https://www.toutiao.com/trending/7724012914541134345/",
+      "rank": 5,
+      "first_seen": "2026-12-28T00:01:14.998026+00:00",
+      "last_seen": "2026-12-28T00:01:14.998026+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,8 +78,21 @@
       "platform_name": "今日头条",
       "title": "比亚迪为三百万用户免费升级城市领航",
       "url": "https://www.toutiao.com/trending/7723969674648273418/",
-      "rank": 8,
+      "rank": 21,
       "first_seen": "2026-12-27T15:01:08.070883+00:00",
+      "last_seen": "2026-12-28T00:01:14.998026+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "85b8ddf13d4781ba68f3612fa20952ae832bfd443e3941021d078bd476cc6740",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "比亚迪于 12 月 27 日 19:00 举行智能化发布会，有哪些值得关注的亮点？",
+      "url": "https://www.zhihu.com/question/2119764834745049797",
+      "rank": 4,
+      "first_seen": "2026-12-27T13:01:04.708750+00:00",
       "last_seen": "2026-12-27T23:00:47.257315+00:00",
       "matched_terms": [
         "brand_byd"
