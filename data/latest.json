@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-28T06:00:53.653090+00:00",
+  "generated_at": "2026-12-28T07:01:06.629929+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 5,
-    "retained_signals": 23
+    "matched_current": 6,
+    "retained_signals": 24
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,22 @@
       "platform_name": "知乎",
       "title": "比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？",
       "url": "https://www.zhihu.com/question/2120565150449264184",
-      "rank": 7,
+      "rank": 2,
       "first_seen": "2026-12-28T01:01:16.155614+00:00",
-      "last_seen": "2026-12-28T06:00:53.653090+00:00",
+      "last_seen": "2026-12-28T07:01:06.629929+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "b51440745d28cd23a0637eef9ce1387774fc67e46a47893eaa4b703544edc49b",
+      "platform": "baidu",
+      "platform_name": "百度热搜",
+      "title": "比亚迪为三百万用户免费城市领航",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E4%B8%BA%E4%B8%89%E7%99%BE%E4%B8%87%E7%94%A8%E6%88%B7%E5%85%8D%E8%B4%B9%E5%9F%8E%E5%B8%82%E9%A2%86%E8%88%AA",
+      "rank": 7,
+      "first_seen": "2026-12-28T07:01:06.629929+00:00",
+      "last_seen": "2026-12-28T07:01:06.629929+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -80,7 +93,7 @@
       "url": "https://www.zhihu.com/question/2120606149661741362",
       "rank": 11,
       "first_seen": "2026-12-28T01:01:16.155614+00:00",
-      "last_seen": "2026-12-28T06:00:53.653090+00:00",
+      "last_seen": "2026-12-28T07:01:06.629929+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -93,7 +106,7 @@
       "url": "https://www.cls.cn/detail/2573784",
       "rank": 12,
       "first_seen": "2026-12-28T05:01:09.398916+00:00",
-      "last_seen": "2026-12-28T06:00:53.653090+00:00",
+      "last_seen": "2026-12-28T07:01:06.629929+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -104,9 +117,9 @@
       "platform_name": "抖音",
       "title": "比亚迪追加投资地平线",
       "url": "https://www.douyin.com/hot/2839270",
-      "rank": 13,
+      "rank": 12,
       "first_seen": "2026-12-28T06:00:53.653090+00:00",
-      "last_seen": "2026-12-28T06:00:53.653090+00:00",
+      "last_seen": "2026-12-28T07:01:06.629929+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -117,9 +130,9 @@
       "platform_name": "今日头条",
       "title": "王传福要求比亚迪高管不评价同行",
       "url": "https://www.toutiao.com/trending/7724164238213956105/",
-      "rank": 14,
+      "rank": 19,
       "first_seen": "2026-12-28T04:00:57.114523+00:00",
-      "last_seen": "2026-12-28T06:00:53.653090+00:00",
+      "last_seen": "2026-12-28T07:01:06.629929+00:00",
       "matched_terms": [
         "brand_byd"
       ]
