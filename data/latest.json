@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-28T04:00:57.114523+00:00",
+  "generated_at": "2026-12-28T05:01:09.398916+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,7 +54,7 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 4,
+    "matched_current": 5,
     "retained_signals": 22
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
@@ -67,7 +67,20 @@
       "url": "https://www.zhihu.com/question/2120565150449264184",
       "rank": 7,
       "first_seen": "2026-12-28T01:01:16.155614+00:00",
-      "last_seen": "2026-12-28T04:00:57.114523+00:00",
+      "last_seen": "2026-12-28T05:01:09.398916+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "2aada6e7b0f467a76d92d32d633ed54120ec2b40d9fadc12b773372c7e176791",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "王传福要求比亚迪高管不评价同行",
+      "url": "https://www.toutiao.com/trending/7724164238213956105/",
+      "rank": 8,
+      "first_seen": "2026-12-28T04:00:57.114523+00:00",
+      "last_seen": "2026-12-28T05:01:09.398916+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -80,7 +93,20 @@
       "url": "https://www.zhihu.com/question/2120606149661741362",
       "rank": 11,
       "first_seen": "2026-12-28T01:01:16.155614+00:00",
-      "last_seen": "2026-12-28T04:00:57.114523+00:00",
+      "last_seen": "2026-12-28T05:01:09.398916+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "a5af57b0acd6607d3cec8312382008eda47830c3020a34375016406377079076",
+      "platform": "cls-hot",
+      "platform_name": "财联社热门",
+      "title": "天神之眼C“少赚150亿”、L3级自动驾驶2028年全面就绪 比亚迪智驾分步推进中",
+      "url": "https://www.cls.cn/detail/2573784",
+      "rank": 13,
+      "first_seen": "2026-12-28T05:01:09.398916+00:00",
+      "last_seen": "2026-12-28T05:01:09.398916+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -91,22 +117,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪：L3有望2028年公告上牌",
       "url": "https://www.toutiao.com/trending/7717133749548502562/",
-      "rank": 13,
+      "rank": 15,
       "first_seen": "2026-12-28T04:00:57.114523+00:00",
-      "last_seen": "2026-12-28T04:00:57.114523+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "2aada6e7b0f467a76d92d32d633ed54120ec2b40d9fadc12b773372c7e176791",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "王传福要求比亚迪高管不评价同行",
-      "url": "https://www.toutiao.com/trending/7724164238213956105/",
-      "rank": 21,
-      "first_seen": "2026-12-28T04:00:57.114523+00:00",
-      "last_seen": "2026-12-28T04:00:57.114523+00:00",
+      "last_seen": "2026-12-28T05:01:09.398916+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -336,19 +349,6 @@
       "last_seen": "2026-12-21T14:01:11.710335+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "6c19ca77a2a36e60e7845cb5403539774623fea8c8b173c8290d349a9a9c019a",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "方程豹钛6测试车最新谍照曝光",
-      "url": "https://www.toutiao.com/trending/7720969587256295465/",
-      "rank": 20,
-      "first_seen": "2026-12-21T04:00:51.602272+00:00",
-      "last_seen": "2026-12-21T05:01:04.684804+00:00",
-      "matched_terms": [
-        "brand_fangchengbao"
       ]
     }
   ]
