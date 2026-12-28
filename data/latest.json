@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-28T00:01:14.998026+00:00",
+  "generated_at": "2026-12-28T01:01:16.155614+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -23,8 +23,8 @@
         "status": "success"
       },
       {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
+        "platform_id": "bilibili-hot-search",
+        "name": "bilibili 热搜",
         "status": "success"
       },
       {
@@ -48,26 +48,52 @@
         "status": "success"
       },
       {
-        "platform_id": "bilibili-hot-search",
-        "name": "bilibili 热搜",
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
         "status": "failed"
       }
     ],
-    "total_items": 173,
-    "matched_current": 2,
-    "retained_signals": 18
+    "total_items": 183,
+    "matched_current": 3,
+    "retained_signals": 20
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "aa0528cd4b460bf3563d66d3c7d5d023ddd8dc256ae0602eb7bc69c85fc631c7",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？",
+      "url": "https://www.zhihu.com/question/2120565150449264184",
+      "rank": 7,
+      "first_seen": "2026-12-28T01:01:16.155614+00:00",
+      "last_seen": "2026-12-28T01:01:16.155614+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "c83d22670abdf7f8e3081235c1525770c9198b5327107e692b9b1a547ebb4307",
       "platform": "toutiao",
       "platform_name": "今日头条",
       "title": "比亚迪副总裁称未来汽车是具身智能",
       "url": "https://www.toutiao.com/trending/7724012914541134345/",
-      "rank": 5,
+      "rank": 8,
       "first_seen": "2026-12-28T00:01:14.998026+00:00",
-      "last_seen": "2026-12-28T00:01:14.998026+00:00",
+      "last_seen": "2026-12-28T01:01:16.155614+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "e56428ce2d63ea645531c408f7a67a12e70679e24046073a07c077451ebe9607",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "如何评价比亚迪天神之眼 C 的准城市领航 12 月陆续全量推送，300 万辆老车主这次能真正用上吗？",
+      "url": "https://www.zhihu.com/question/2120606149661741362",
+      "rank": 13,
+      "first_seen": "2026-12-28T01:01:16.155614+00:00",
+      "last_seen": "2026-12-28T01:01:16.155614+00:00",
       "matched_terms": [
         "brand_byd"
       ]
