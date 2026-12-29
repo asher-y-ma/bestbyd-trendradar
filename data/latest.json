@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-29T00:01:09.933910+00:00",
+  "generated_at": "2026-12-29T01:01:01.012408+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,10 +55,23 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 30
+    "retained_signals": 31
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "e9d6ff29a97e81697f04e61dd6202480677bea489d608f1172a127160db0d2aa",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪的高端之路难在哪",
+      "url": "https://www.toutiao.com/trending/7724256921545409062/",
+      "rank": 24,
+      "first_seen": "2026-12-29T01:01:01.012408+00:00",
+      "last_seen": "2026-12-29T01:01:01.012408+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "69ff74ebb89b64ee3d5c3c2d3122a9f4e449c3b3e2678368ab5c2ee0eb38b252",
       "platform": "toutiao",
