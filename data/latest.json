@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-29T06:00:59.359498+00:00",
+  "generated_at": "2026-12-29T07:01:22.529393+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -67,10 +67,23 @@
       "url": "https://www.zhihu.com/question/2120555393281803480",
       "rank": 20,
       "first_seen": "2026-12-29T02:00:58.379896+00:00",
-      "last_seen": "2026-12-29T06:00:59.359498+00:00",
+      "last_seen": "2026-12-29T07:01:22.529393+00:00",
       "matched_terms": [
         "brand_byd",
         "tech_charging"
+      ]
+    },
+    {
+      "id": "7893af7ebc67e425277862bbc61236cc03797e141b36224380ab29a09f68cb2c",
+      "platform": "weibo",
+      "platform_name": "微博",
+      "title": "美媒探访比亚迪工厂唯独进不了美国",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%AA%92%E6%8E%A2%E8%AE%BF%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%B7%A5%E5%8E%82%E5%94%AF%E7%8B%AC%E8%BF%9B%E4%B8%8D%E4%BA%86%E7%BE%8E%E5%9B%BD",
+      "rank": 24,
+      "first_seen": "2026-12-29T07:01:22.529393+00:00",
+      "last_seen": "2026-12-29T07:01:22.529393+00:00",
+      "matched_terms": [
+        "brand_byd"
       ]
     },
     {
@@ -493,19 +506,6 @@
       "rank": 19,
       "first_seen": "2026-12-22T11:00:59.328126+00:00",
       "last_seen": "2026-12-23T02:01:03.088307+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "c8e238d50705220721a1e49e826de64f150d678a1bc10487f07e4fb4948df188",
-      "platform": "bilibili-hot-search",
-      "platform_name": "bilibili 热搜",
-      "title": "比亚迪联手威廉姆斯或收购小红牛",
-      "url": "https://search.bilibili.com/all?keyword=%E6%AF%94%E4%BA%9A%E8%BF%AA%E8%81%94%E6%89%8B%E5%A8%81%E5%BB%89%E5%A7%86%E6%96%AF%E6%88%96%E6%94%B6%E8%B4%AD%E5%B0%8F%E7%BA%A2%E7%89%9B",
-      "rank": 28,
-      "first_seen": "2026-12-22T06:01:10.079252+00:00",
-      "last_seen": "2026-12-22T06:01:10.079252+00:00",
       "matched_terms": [
         "brand_byd"
       ]
