@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-29T05:01:10.595865+00:00",
+  "generated_at": "2026-12-29T06:00:59.359498+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 33
+    "matched_current": 2,
+    "retained_signals": 34
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,12 +65,25 @@
       "platform_name": "知乎",
       "title": "如何评价比亚迪在闪充速度排行榜中排名垫底？",
       "url": "https://www.zhihu.com/question/2120555393281803480",
-      "rank": 19,
+      "rank": 20,
       "first_seen": "2026-12-29T02:00:58.379896+00:00",
-      "last_seen": "2026-12-29T05:01:10.595865+00:00",
+      "last_seen": "2026-12-29T06:00:59.359498+00:00",
       "matched_terms": [
         "brand_byd",
         "tech_charging"
+      ]
+    },
+    {
+      "id": "f0af717b542916cccc81616252f7af8865c80a238e5b8df2bbd2c754326180e1",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "疑似方程豹钛7升降车顶帐篷版曝光",
+      "url": "https://www.toutiao.com/trending/7723644649797091366/",
+      "rank": 22,
+      "first_seen": "2026-12-29T06:00:59.359498+00:00",
+      "last_seen": "2026-12-29T06:00:59.359498+00:00",
+      "matched_terms": [
+        "brand_fangchengbao"
       ]
     },
     {
