@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-29T01:01:01.012408+00:00",
+  "generated_at": "2026-12-29T02:00:58.379896+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -33,11 +33,6 @@
         "status": "success"
       },
       {
-        "platform_id": "cls-hot",
-        "name": "财联社热门",
-        "status": "success"
-      },
-      {
         "platform_id": "weibo",
         "name": "微博",
         "status": "success"
@@ -51,23 +46,42 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "cls-hot",
+        "name": "财联社热门",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 31
+    "total_items": 190,
+    "matched_current": 2,
+    "retained_signals": 32
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "e24644138d372d23ae7feb0d7156108a871475ebe35971154ae6fcc9896c3542",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "如何评价比亚迪在闪充速度排行榜中排名垫底？",
+      "url": "https://www.zhihu.com/question/2120555393281803480",
+      "rank": 13,
+      "first_seen": "2026-12-29T02:00:58.379896+00:00",
+      "last_seen": "2026-12-29T02:00:58.379896+00:00",
+      "matched_terms": [
+        "brand_byd",
+        "tech_charging"
+      ]
+    },
     {
       "id": "e9d6ff29a97e81697f04e61dd6202480677bea489d608f1172a127160db0d2aa",
       "platform": "toutiao",
       "platform_name": "今日头条",
       "title": "比亚迪的高端之路难在哪",
       "url": "https://www.toutiao.com/trending/7724256921545409062/",
-      "rank": 24,
+      "rank": 28,
       "first_seen": "2026-12-29T01:01:01.012408+00:00",
-      "last_seen": "2026-12-29T01:01:01.012408+00:00",
+      "last_seen": "2026-12-29T02:00:58.379896+00:00",
       "matched_terms": [
         "brand_byd"
       ]
