@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-29T15:01:12.592548+00:00",
+  "generated_at": "2026-12-29T16:00:53.255082+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
-    "retained_signals": 36
+    "matched_current": 3,
+    "retained_signals": 37
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,9 +67,22 @@
       "url": "https://www.zhihu.com/question/2120944728942434234",
       "rank": 5,
       "first_seen": "2026-12-29T11:01:09.588781+00:00",
-      "last_seen": "2026-12-29T15:01:12.592548+00:00",
+      "last_seen": "2026-12-29T16:00:53.255082+00:00",
       "matched_terms": [
         "brand_byd"
+      ]
+    },
+    {
+      "id": "23eea94e9334b7b6d26fef6d2e99f5f8c2a9488a57180ded08baf9b57e87b33c",
+      "platform": "weibo",
+      "platform_name": "微博",
+      "title": "腾势Z三款价格公布",
+      "url": "https://s.weibo.com/weibo?q=%E8%85%BE%E5%8A%BFZ%E4%B8%89%E6%AC%BE%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83",
+      "rank": 10,
+      "first_seen": "2026-12-29T16:00:53.255082+00:00",
+      "last_seen": "2026-12-29T16:00:53.255082+00:00",
+      "matched_terms": [
+        "brand_denza"
       ]
     },
     {
@@ -80,7 +93,7 @@
       "url": "https://www.zhihu.com/question/2120555393281803480",
       "rank": 20,
       "first_seen": "2026-12-29T02:00:58.379896+00:00",
-      "last_seen": "2026-12-29T15:01:12.592548+00:00",
+      "last_seen": "2026-12-29T16:00:53.255082+00:00",
       "matched_terms": [
         "brand_byd",
         "tech_charging"
