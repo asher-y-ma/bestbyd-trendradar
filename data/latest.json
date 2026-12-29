@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-28T23:01:00.852285+00:00",
+  "generated_at": "2026-12-29T00:01:09.933910+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
+    "matched_current": 1,
     "retained_signals": 30
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "69ff74ebb89b64ee3d5c3c2d3122a9f4e449c3b3e2678368ab5c2ee0eb38b252",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪全新SUV曝光",
+      "url": "https://www.toutiao.com/trending/7723445040975004170/",
+      "rank": 17,
+      "first_seen": "2026-12-28T13:01:00.996197+00:00",
+      "last_seen": "2026-12-29T00:01:09.933910+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "f1243a60ac990662a555d46a815ae1ceeb8a62f943c3a47ce905a15de8b82be5",
       "platform": "zhihu",
@@ -67,19 +80,6 @@
       "url": "https://www.zhihu.com/question/2120632567330247131",
       "rank": 12,
       "first_seen": "2026-12-28T15:01:10.495893+00:00",
-      "last_seen": "2026-12-28T23:01:00.852285+00:00",
-      "matched_terms": [
-        "brand_byd"
-      ]
-    },
-    {
-      "id": "69ff74ebb89b64ee3d5c3c2d3122a9f4e449c3b3e2678368ab5c2ee0eb38b252",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪全新SUV曝光",
-      "url": "https://www.toutiao.com/trending/7723445040975004170/",
-      "rank": 15,
-      "first_seen": "2026-12-28T13:01:00.996197+00:00",
       "last_seen": "2026-12-28T23:01:00.852285+00:00",
       "matched_terms": [
         "brand_byd"
