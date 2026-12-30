@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-30T06:01:14.918304+00:00",
+  "generated_at": "2026-12-30T07:00:55.737912+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,8 +10,13 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
+      {
+        "platform_id": "toutiao",
+        "name": "今日头条",
+        "status": "success"
+      },
       {
         "platform_id": "baidu",
         "name": "百度热搜",
@@ -46,15 +51,10 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "toutiao",
-        "name": "今日头条",
-        "status": "failed"
       }
     ],
-    "total_items": 173,
-    "matched_current": 0,
+    "total_items": 203,
+    "matched_current": 1,
     "retained_signals": 38
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "比亚迪李柯三称 「我不在乎」，回应马斯克 15 年前的嘲笑，两家新能源车企这十五年是否实现攻守转换？",
       "url": "https://www.zhihu.com/question/2121008516865573842",
-      "rank": 20,
+      "rank": 16,
       "first_seen": "2026-12-30T04:01:23.169963+00:00",
-      "last_seen": "2026-12-30T04:01:23.169963+00:00",
+      "last_seen": "2026-12-30T07:00:55.737912+00:00",
       "matched_terms": [
         "brand_byd"
       ]
