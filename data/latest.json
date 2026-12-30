@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-30T22:01:04.851192+00:00",
+  "generated_at": "2026-12-30T23:01:04.572407+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 39
+    "matched_current": 2,
+    "retained_signals": 40
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,22 @@
       "platform_name": "知乎",
       "title": "从三年累销超 160 万辆，到比亚迪第二代海鸥上市即热销，这款纯电车凭什么能火两代？",
       "url": "https://www.zhihu.com/question/2121602619328165016",
-      "rank": 15,
+      "rank": 18,
       "first_seen": "2026-12-30T18:00:55.001824+00:00",
-      "last_seen": "2026-12-30T22:01:04.851192+00:00",
+      "last_seen": "2026-12-30T23:01:04.572407+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "394196061de0a79cc4c3952fca3100140ccf963e02ae650545cb0204b56482a8",
+      "platform": "weibo",
+      "platform_name": "微博",
+      "title": "比亚迪高管称美国车企没竞争力",
+      "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E4%BA%9A%E8%BF%AA%E9%AB%98%E7%AE%A1%E7%A7%B0%E7%BE%8E%E5%9B%BD%E8%BD%A6%E4%BC%81%E6%B2%A1%E7%AB%9E%E4%BA%89%E5%8A%9B",
+      "rank": 26,
+      "first_seen": "2026-12-30T23:01:04.572407+00:00",
+      "last_seen": "2026-12-30T23:01:04.572407+00:00",
       "matched_terms": [
         "brand_byd"
       ]
