@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-30T03:01:17.264734+00:00",
+  "generated_at": "2026-12-30T04:01:23.169963+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -23,8 +23,8 @@
         "status": "success"
       },
       {
-        "platform_id": "bilibili-hot-search",
-        "name": "bilibili 热搜",
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -48,17 +48,43 @@
         "status": "success"
       },
       {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
+        "platform_id": "bilibili-hot-search",
+        "name": "bilibili 热搜",
         "status": "failed"
       }
     ],
-    "total_items": 183,
-    "matched_current": 0,
-    "retained_signals": 36
+    "total_items": 173,
+    "matched_current": 2,
+    "retained_signals": 38
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "9dd7796a504f877f8fad18e2c612896738fdc8f04edcf3a692576149f34d8a6f",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "比亚迪李柯三称 「我不在乎」，回应马斯克 15 年前的嘲笑，两家新能源车企这十五年是否实现攻守转换？",
+      "url": "https://www.zhihu.com/question/2121008516865573842",
+      "rank": 20,
+      "first_seen": "2026-12-30T04:01:23.169963+00:00",
+      "last_seen": "2026-12-30T04:01:23.169963+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "bc0e80579f5959155376cce4b0f938344e8716bed546e913e41a35dbd0f6df2f",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "腾势Z以量产规格登顶国内五大赛道",
+      "url": "https://www.toutiao.com/trending/7724233887295225866/",
+      "rank": 23,
+      "first_seen": "2026-12-30T04:01:23.169963+00:00",
+      "last_seen": "2026-12-30T04:01:23.169963+00:00",
+      "matched_terms": [
+        "brand_denza"
+      ]
+    },
     {
       "id": "e24644138d372d23ae7feb0d7156108a871475ebe35971154ae6fcc9896c3542",
       "platform": "zhihu",
