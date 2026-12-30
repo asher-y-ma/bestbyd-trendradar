@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-30T17:01:06.237132+00:00",
+  "generated_at": "2026-12-30T18:00:55.001824+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 38
+    "matched_current": 1,
+    "retained_signals": 39
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "d86e940efd09a540e244cf4100ed13c7b21edd27938cef10f4204755540a1850",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "从三年累销超 160 万辆，到比亚迪第二代海鸥上市即热销，这款纯电车凭什么能火两代？",
+      "url": "https://www.zhihu.com/question/2121602619328165016",
+      "rank": 14,
+      "first_seen": "2026-12-30T18:00:55.001824+00:00",
+      "last_seen": "2026-12-30T18:00:55.001824+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "8cd31882b65c1cebb0c53ccabc6676e3ac73867261101478b3ee640fcd44c418",
       "platform": "baidu",
