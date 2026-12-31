@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-31T17:01:01.104242+00:00",
+  "generated_at": "2026-12-31T18:01:09.398364+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 39
+    "matched_current": 1,
+    "retained_signals": 40
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "a312d291676e7e8c3d41d2d69494c32c39c10b2789e8784dada37d3bae672fd6",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪电子执行董事江向荣被刑拘",
+      "url": "https://www.toutiao.com/trending/7725469250319680026/",
+      "rank": 18,
+      "first_seen": "2026-12-31T18:01:09.398364+00:00",
+      "last_seen": "2026-12-31T18:01:09.398364+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "d86e940efd09a540e244cf4100ed13c7b21edd27938cef10f4204755540a1850",
       "platform": "zhihu",
