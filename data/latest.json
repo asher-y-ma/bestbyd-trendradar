@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2026-12-31T16:01:01.441486+00:00",
+  "generated_at": "2026-12-31T17:01:01.104242+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "degraded",
+    "status": "ok",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -33,6 +33,11 @@
         "status": "success"
       },
       {
+        "platform_id": "cls-hot",
+        "name": "财联社热门",
+        "status": "success"
+      },
+      {
         "platform_id": "weibo",
         "name": "微博",
         "status": "success"
@@ -46,16 +51,11 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
-      },
-      {
-        "platform_id": "cls-hot",
-        "name": "财联社热门",
-        "status": "failed"
       }
     ],
-    "total_items": 190,
+    "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 40
+    "retained_signals": 39
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -572,19 +572,6 @@
       "last_seen": "2026-12-25T06:01:01.786385+00:00",
       "matched_terms": [
         "brand_fangchengbao"
-      ]
-    },
-    {
-      "id": "9244068402721f73eb27bb9ba9ed9c941b7f9222714dfc43f3bf8129dab01350",
-      "platform": "bilibili-hot-search",
-      "platform_name": "bilibili 热搜",
-      "title": "路虎为什么要告比亚迪",
-      "url": "https://search.bilibili.com/all?keyword=%E8%B7%AF%E8%99%8E%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%91%8A%E6%AF%94%E4%BA%9A%E8%BF%AA",
-      "rank": 29,
-      "first_seen": "2026-12-24T16:01:12.159367+00:00",
-      "last_seen": "2026-12-24T16:01:12.159367+00:00",
-      "matched_terms": [
-        "brand_byd"
       ]
     }
   ]
