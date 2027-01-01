@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-01T13:01:09.395142+00:00",
+  "generated_at": "2027-01-01T14:01:09.437513+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪去年卖超460万辆",
       "url": "https://www.toutiao.com/trending/7725764992121307686/",
-      "rank": 10,
+      "rank": 18,
       "first_seen": "2027-01-01T11:01:12.636083+00:00",
-      "last_seen": "2027-01-01T13:01:09.395142+00:00",
+      "last_seen": "2027-01-01T14:01:09.437513+00:00",
       "matched_terms": [
         "brand_byd"
       ]
