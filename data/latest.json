@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-01T01:01:08.095533+00:00",
+  "generated_at": "2027-01-01T02:01:15.071278+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -65,9 +65,9 @@
       "platform_name": "今日头条",
       "title": "比亚迪电子执行董事江向荣被刑拘",
       "url": "https://www.toutiao.com/trending/7725469250319680026/",
-      "rank": 9,
+      "rank": 19,
       "first_seen": "2026-12-31T18:01:09.398364+00:00",
-      "last_seen": "2027-01-01T01:01:08.095533+00:00",
+      "last_seen": "2027-01-01T02:01:15.071278+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -78,9 +78,9 @@
       "platform_name": "微博",
       "title": "比亚迪电子执行董事江向荣被刑拘",
       "url": "https://s.weibo.com/weibo?q=%23%E6%AF%94%E4%BA%9A%E8%BF%AA%E7%94%B5%E5%AD%90%E6%89%A7%E8%A1%8C%E8%91%A3%E4%BA%8B%E6%B1%9F%E5%90%91%E8%8D%A3%E8%A2%AB%E5%88%91%E6%8B%98%23",
-      "rank": 30,
+      "rank": 26,
       "first_seen": "2027-01-01T01:01:08.095533+00:00",
-      "last_seen": "2027-01-01T01:01:08.095533+00:00",
+      "last_seen": "2027-01-01T02:01:15.071278+00:00",
       "matched_terms": [
         "brand_byd"
       ]
