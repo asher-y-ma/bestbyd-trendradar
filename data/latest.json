@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-01T10:00:53.790946+00:00",
+  "generated_at": "2027-01-01T11:01:12.636083+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,10 +55,23 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 40
+    "retained_signals": 41
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "1bdb47480cff9e7db6de2eadca3eacfb3bea22823b9cc8029c82a67ad1c634f8",
+      "platform": "toutiao",
+      "platform_name": "今日头条",
+      "title": "比亚迪2026年销售超460万辆",
+      "url": "https://www.toutiao.com/trending/7725764992121307686/",
+      "rank": 7,
+      "first_seen": "2027-01-01T11:01:12.636083+00:00",
+      "last_seen": "2027-01-01T11:01:12.636083+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "2fbbcf3b99ec26ef66df827d1bb10548e416cc3eaafb9ba584173b32741e70d4",
       "platform": "toutiao",
