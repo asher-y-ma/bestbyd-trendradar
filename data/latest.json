@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-01T20:01:01.034392+00:00",
+  "generated_at": "2027-01-01T21:00:52.326260+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,11 +20,6 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
-        "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -51,14 +46,32 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
-    "matched_current": 0,
-    "retained_signals": 41
+    "total_items": 183,
+    "matched_current": 1,
+    "retained_signals": 42
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "b91532707ba44d59df046b8658e725b35530fef914b311df14d6740870b53c1d",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "比亚迪 2026 年销量 460.57 万压线超过去年，如何看待这一成绩？",
+      "url": "https://www.zhihu.com/question/2122391027189400041",
+      "rank": 8,
+      "first_seen": "2027-01-01T21:00:52.326260+00:00",
+      "last_seen": "2027-01-01T21:00:52.326260+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "1bdb47480cff9e7db6de2eadca3eacfb3bea22823b9cc8029c82a67ad1c634f8",
       "platform": "toutiao",
