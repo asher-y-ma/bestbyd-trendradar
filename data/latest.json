@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-01T05:00:51.725937+00:00",
+  "generated_at": "2027-01-01T06:01:05.984507+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 0,
-    "retained_signals": 41
+    "retained_signals": 40
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -585,19 +585,6 @@
       "last_seen": "2026-12-25T09:01:15.503975+00:00",
       "matched_terms": [
         "brand_byd"
-      ]
-    },
-    {
-      "id": "6a8847d4ed38fccefc28b5bd75650ed7f25d1dde388d1cfb62b468db676ed5ce",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "方程豹累计销量突破70万辆",
-      "url": "https://www.toutiao.com/trending/7722329466109820954/",
-      "rank": 23,
-      "first_seen": "2026-12-25T05:01:12.393598+00:00",
-      "last_seen": "2026-12-25T06:01:01.786385+00:00",
-      "matched_terms": [
-        "brand_fangchengbao"
       ]
     }
   ]
