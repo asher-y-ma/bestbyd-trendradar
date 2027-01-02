@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-02T00:01:01.134380+00:00",
+  "generated_at": "2027-01-02T01:00:56.247303+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,11 +54,24 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 2,
-    "retained_signals": 43
+    "matched_current": 1,
+    "retained_signals": 44
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
+    {
+      "id": "9ebbecf9a56cda9cebb0172ab6a66fc4ae52a24448fe6e93394981e8422911e9",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "比亚迪 2026 年销量突破 460 万辆，海外销量首次超过 180 万辆，同比增长 76.5%，如何评价这一成绩？",
+      "url": "https://www.zhihu.com/question/2122410158831825050",
+      "rank": 5,
+      "first_seen": "2027-01-02T01:00:56.247303+00:00",
+      "last_seen": "2027-01-02T01:00:56.247303+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
     {
       "id": "b91532707ba44d59df046b8658e725b35530fef914b311df14d6740870b53c1d",
       "platform": "zhihu",
