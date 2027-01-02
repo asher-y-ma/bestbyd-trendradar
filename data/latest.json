@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-02T08:01:09.203217+00:00",
+  "generated_at": "2027-01-02T09:00:47.646322+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 43
+    "retained_signals": 42
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -65,9 +65,9 @@
       "platform_name": "知乎",
       "title": "比亚迪 2026 年销量突破 460 万辆，海外销量首次超过 180 万辆，同比增长 76.5%，如何评价这一成绩？",
       "url": "https://www.zhihu.com/question/2122410158831825050",
-      "rank": 9,
+      "rank": 14,
       "first_seen": "2027-01-02T01:00:56.247303+00:00",
-      "last_seen": "2027-01-02T08:01:09.203217+00:00",
+      "last_seen": "2027-01-02T09:00:47.646322+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -607,20 +607,6 @@
       "rank": 30,
       "first_seen": "2026-12-26T09:01:07.337823+00:00",
       "last_seen": "2026-12-26T09:01:07.337823+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "tech_charging"
-      ]
-    },
-    {
-      "id": "a8a051f062cd8132865d486ca8cee8fad15a840eb4a6b1b3808a388580c7d802",
-      "platform": "toutiao",
-      "platform_name": "今日头条",
-      "title": "比亚迪第3000座闪充高速站落成",
-      "url": "https://www.toutiao.com/trending/7722653686832385572/",
-      "rank": 23,
-      "first_seen": "2026-12-26T08:01:15.487412+00:00",
-      "last_seen": "2026-12-26T08:01:15.487412+00:00",
       "matched_terms": [
         "brand_byd",
         "tech_charging"
