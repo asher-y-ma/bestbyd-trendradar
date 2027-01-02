@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-01T23:01:02.540154+00:00",
+  "generated_at": "2027-01-02T00:01:01.134380+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -54,8 +54,8 @@
       }
     ],
     "total_items": 203,
-    "matched_current": 1,
-    "retained_signals": 42
+    "matched_current": 2,
+    "retained_signals": 43
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,20 @@
       "url": "https://www.zhihu.com/question/2122391027189400041",
       "rank": 5,
       "first_seen": "2027-01-01T21:00:52.326260+00:00",
-      "last_seen": "2027-01-01T23:01:02.540154+00:00",
+      "last_seen": "2027-01-02T00:01:01.134380+00:00",
+      "matched_terms": [
+        "brand_byd"
+      ]
+    },
+    {
+      "id": "4bacb1629e4af9e2b60c1066d27e2c978e359e945e29563d03ba35962453c8a8",
+      "platform": "baidu",
+      "platform_name": "百度热搜",
+      "title": "比亚迪登顶全球新能源车销冠",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E7%99%BB%E9%A1%B6%E5%85%A8%E7%90%83%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E9%94%80%E5%86%A0",
+      "rank": 25,
+      "first_seen": "2027-01-02T00:01:01.134380+00:00",
+      "last_seen": "2027-01-02T00:01:01.134380+00:00",
       "matched_terms": [
         "brand_byd"
       ]
