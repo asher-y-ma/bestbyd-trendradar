@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-02T06:00:59.129395+00:00",
+  "generated_at": "2027-01-02T07:00:51.757765+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -55,7 +55,7 @@
     ],
     "total_items": 203,
     "matched_current": 1,
-    "retained_signals": 44
+    "retained_signals": 43
   },
   "editorial_note": "Hotlist observations identify topics, not verified facts or original publication dates. BestBYD requires source evidence before writing.",
   "signals": [
@@ -67,7 +67,7 @@
       "url": "https://www.zhihu.com/question/2122410158831825050",
       "rank": 14,
       "first_seen": "2027-01-02T01:00:56.247303+00:00",
-      "last_seen": "2027-01-02T06:00:59.129395+00:00",
+      "last_seen": "2027-01-02T07:00:51.757765+00:00",
       "matched_terms": [
         "brand_byd"
       ]
@@ -624,20 +624,6 @@
       "matched_terms": [
         "brand_byd",
         "tech_charging"
-      ]
-    },
-    {
-      "id": "0f0e2ce75608d31c42c986452fc92c51c7d31a4015b5cbc2756fb69c577c0929",
-      "platform": "zhihu",
-      "platform_name": "知乎",
-      "title": "比亚迪第三代秦 PLUS EV 上市 9.69 万元起，9 万级纯电家轿的价值标准是不是又被提高了？",
-      "url": "https://www.zhihu.com/question/2119446991298106891",
-      "rank": 14,
-      "first_seen": "2026-12-26T06:01:01.570117+00:00",
-      "last_seen": "2026-12-26T06:01:01.570117+00:00",
-      "matched_terms": [
-        "brand_byd",
-        "model_qin"
       ]
     }
   ]
