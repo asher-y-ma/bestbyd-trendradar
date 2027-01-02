@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "bestbyd-trendradar",
-  "generated_at": "2027-01-02T14:00:44.814450+00:00",
+  "generated_at": "2027-01-02T15:01:04.731325+00:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repository": "https://github.com/sansan0/TrendRadar",
@@ -10,7 +10,7 @@
     "license": "GPL-3.0"
   },
   "collection": {
-    "status": "ok",
+    "status": "degraded",
     "sources": [
       {
         "platform_id": "toutiao",
@@ -20,11 +20,6 @@
       {
         "platform_id": "baidu",
         "name": "百度热搜",
-        "status": "success"
-      },
-      {
-        "platform_id": "thepaper",
-        "name": "澎湃新闻",
         "status": "success"
       },
       {
@@ -51,9 +46,14 @@
         "platform_id": "zhihu",
         "name": "知乎",
         "status": "success"
+      },
+      {
+        "platform_id": "thepaper",
+        "name": "澎湃新闻",
+        "status": "failed"
       }
     ],
-    "total_items": 203,
+    "total_items": 183,
     "matched_current": 1,
     "retained_signals": 42
   },
@@ -67,7 +67,7 @@
       "url": "https://www.toutiao.com/trending/7726167902402907686/",
       "rank": 18,
       "first_seen": "2027-01-02T13:00:49.417569+00:00",
-      "last_seen": "2027-01-02T14:00:44.814450+00:00",
+      "last_seen": "2027-01-02T15:01:04.731325+00:00",
       "matched_terms": [
         "brand_byd"
       ]
